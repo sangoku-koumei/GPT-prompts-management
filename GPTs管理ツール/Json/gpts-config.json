@@ -1,0 +1,7077 @@
+{
+  "version": 1,
+  "settings": {
+    "defaultSort": "lastUsed",
+    "language": "ja",
+    "ollamaModel": "llama3.1",
+    "ollamaBaseUrl": "http://localhost:11434"
+  },
+  "gpts": [
+    {
+      "id": "f05aba6a-60ae-4e17-b97c-ba3e34291c34",
+      "name": "コンテンツマスターver7",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68fc6b2a37c88191b322d3303a7286e2-kontentumasutaver7",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.129Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "https://chatgpt.com/g/g-684e5e3706488191949ffcbbd41ac08a-r-note-master",
+      "name": "R.note Master",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-684e5e3706488191949ffcbbd41ac08a-r-note-master",
+      "author": "もらってきた",
+      "tags": [
+        "R",
+        "Note-taking",
+        "Master",
+        "",
+        ""
+      ],
+      "category": "仕事/ノートタクティクス",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "eb1cdb73-2729-4039-a247-991a40efe22b",
+      "name": "R.広告maker",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-QHw57qY5D-r-guang-gao-maker",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.129Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "2ae738c0-451a-45b5-95ea-17a90fb3301a",
+      "name": "カルマコード鑑定GPT",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-690738c3a44c8191bf27217f050f5d8a-karumakotojian-ding-gpt",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.129Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "b91a05e2-cdce-4976-b752-6c2d983e0c47",
+      "name": "開運カレンダーGPTｓ (一か月)",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-691b0369d8a08191bad7599e165c05b8-kai-yun-karentagpts-yi-kayue",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.129Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "b8046376-5603-4563-9a75-78ed80e523f6",
+      "name": "究極のセールスライティング【自動化】",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-UrQUPIl9X-jiu-ji-noserusuraiteinku-zi-dong-hua",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.129Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "98feba47-9eb6-4500-aedc-e91dc8b52688",
+      "name": "凄腕オラクルカード占い師.琥珀 (改) (copy)",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68ba7e28c6248191b8b7629f59f5cec3-qi-wan-orakurukatozhan-ishi-hu-po-gai-copy",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.129Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "34aa6ddb-9520-4eb4-8cab-a3ebb5c80c40",
+      "name": "心理テスト動画改",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-S36FIwiO7-xin-li-tesutodong-hua-gai",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.129Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "12f58201-35d7-448a-9580-3a0f5ef6c428",
+      "name": "凄腕タロット占い師.琥珀 (改) (copy)",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-mebf1mX8R-qi-wan-tarotutozhan-ishi-hu-po-gai-copy",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.129Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "3fd51d2d-6462-4968-8e7b-a3a7bf498d0d",
+      "name": "深層ディスカッションAI",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-692d520bab10819195ea2b17adb27a8b-shen-ceng-teisukatusiyonai",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.129Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "bb6c3f5a-62a4-49d0-b2e6-1e5f4394b76a",
+      "name": "文章添削AI",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68995d3f3f348191bf452db359fd37d1-wen-zhang-tian-xue-ai",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.129Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "0a01825b-9ee4-4b8d-9d49-064dd8c0feeb",
+      "name": "鑑定文作成クリエイター",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-693124d8c494819186b9bef0af457d9e-jian-ding-wen-zuo-cheng-kurieita",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.129Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "6a97104a-c54c-48ca-a01c-448a0f6174f9",
+      "name": "ココナラ出品設計アドバイザー",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-693136bf048c8191b41a4aef4c4767f7-kokonarachu-pin-she-ji-atohaisa",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.129Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "969ef79c-c6ee-4c5a-9666-df1de513ddb7",
+      "name": "説明文ライティングGPT",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-69313a1fbc0c81919dc5ef670796d411-shuo-ming-wen-raiteinkugpt",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.129Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "95c1d441-8a99-4cad-9410-48987f21f299",
+      "name": "メッセージ＆レビュー対応GPT",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-69313ca41cd881919e7827f5f453762c-metusesi-rehiyudui-ying-gpt",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "4e9776b6-07cb-40b2-9d94-2a92d01b3ac9",
+      "name": "改善・キーワード・売上プランGPT",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-69314003a4288191ac3a4cb24440fcd2-gai-shan-kiwatomai-shang-hurangpt",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "ebb32ffb-4931-4689-8f53-b1bc5437fe8c",
+      "name": "情報発信1ヶ月計画＋下書きGPT",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-693143c3c00081918c55b06d6f5612ce-qing-bao-fa-xin-1keyue-ji-hua-xia-shu-kigpt",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "9193ac80-deb3-4fcc-918e-c8b0c3200d40",
+      "name": "恋愛偏差値診断",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-GOlp5eHOl-lian-ai-pian-chai-zhi-zhen-duan",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "https://chatgpt.com/g/g-XQoFkHhOm-merutian-xue-mearitiyan",
+      "name": "メール添削めありちゃん",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-XQoFkHhOm-merutian-xue-mearitiyan",
+      "author": "職場",
+      "tags": [
+        "ビジネス",
+        "メール",
+        "添削",
+        "自動化",
+        ""
+      ],
+      "category": "仕事/メール",
+      "workspaces": [
+        "仕事",
+        "office"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67d6460c95c48191840c9ae29c27ed0f-qi-dao-shu-gpts",
+      "name": "祈祷術GPTｓ",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67d6460c95c48191840c9ae29c27ed0f-qi-dao-shu-gpts",
+      "author": "自分",
+      "tags": [
+        "祈祷術",
+        "占い",
+        "",
+        "",
+        ""
+      ],
+      "category": "占い/ fortune_telling",
+      "workspaces": [
+        "学習",
+        "趣味"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "1796d350-b06b-4091-928d-3b2545fe5f0a",
+      "name": "心理テスト作成方法",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-S36FIwiO7-xin-li-tesutodong-hua-gai/c/693a3957-44e4-8320-8323-7b06b0217372",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "8b1af798-142a-48fb-8a57-bd7916de46da",
+      "name": "メール添削依頼",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-XQoFkHhOm-merutian-xue-mearitiyan/c/69396ff5-8804-8329-85ec-c97916369c25",
+      "author": "",
+      "tags": [
+        "ビジネス",
+        "メール"
+      ],
+      "category": "仕事/メール",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "5a0a8c1d-9f9d-4886-988a-1950f5307a66",
+      "name": "依頼内容確認",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67d6460c95c48191840c9ae29c27ed0f-qi-dao-shu-gpts/c/69311ad3-c68c-8332-a802-d7e0f1fd03ec",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "d839ef6d-ef5c-4723-91d6-bd2de4dc00b5",
+      "name": "ライティング確認と指示",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68995d3f3f348191bf452db359fd37d1-wen-zhang-tian-xue-ai/c/69396f37-3128-8327-8751-db573b9435c6",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "f41fdefa-daf7-4786-85e2-224da8441c59",
+      "name": "恋愛テーマ提案",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68ba7e28c6248191b8b7629f59f5cec3-qi-wan-orakurukatozhan-ishi-hu-po-gai-copy/c/69395f80-d380-832c-9262-037451302d14",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "63c9a898-0864-4560-971a-d3ef595f342a",
+      "name": "おまかせ作成準備",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-mebf1mX8R-qi-wan-tarotutozhan-ishi-hu-po-gai-copy/c/69395f7d-ab44-832d-a19f-6b07fc3fd271",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "c3ff4fa4-199c-4753-945c-a12455c69a3f",
+      "name": "恋愛診断結果分析",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-GOlp5eHOl-lian-ai-pian-chai-zhi-zhen-duan/c/69392173-3e5c-8321-a656-69a7f82c645b",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "5d65ecd7-ff28-4fa5-9c96-bff1fe73c42d",
+      "name": "恋愛偏差値診断開始",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-GOlp5eHOl-lian-ai-pian-chai-zhi-zhen-duan/c/6938d58e-44fc-8324-b4fc-b93788ce4cd0",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "5d4274d0-0f5b-4ea0-a668-e8b58c6f72ec",
+      "name": "始める方法",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-684e5e3706488191949ffcbbd41ac08a-r-note-master/c/6937af5b-f1f8-8324-b131-50cc55beccf1",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "2e4996b1-935d-4a44-9c94-8a1e20c88e56",
+      "name": "アップセルコピー職人GPTアップセルが決まらない原因を追究し決まるアップセル文を作成するGPT自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-691f03a0728c8191a9f20a4c5508c2cc-atuhuserukohizhi-ren-gpt",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "06fe1121-d5a0-47d9-9c83-4f18b56edca2",
+      "name": "無料鑑定（占いの学校aチーム専用）１０００～１５００文字の鑑定文を作る6 チャットリンクを受け取った人6 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68f24b8c64348191bc67d32229239149-wu-liao-jian-ding-zhan-inoxue-xiao-atimuzhuan-yong",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "732ec8f5-7c3b-4c55-b9ac-8fe82697cdd8",
+      "name": "鑑定書ペルソナスコアGPT（占いの学校aチーム専用）依頼主（ペルソナ）になりきって鑑定書を採点します10+ チャットリンクを受け取った人10+ チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68f21c3998f88191a327a35090cd7383-jian-ding-shu-herusonasukoagpt-zhan-inoxue-xiao-atimuzhuan-yong",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "6751f7a3-6b30-4949-b061-746ae391a43f",
+      "name": "プロンプト構築GPTｓ（占いの学校aチーム専用）より良いプロンプトを一緒に考えて添削してくれるGPT5 チャットリンクを受け取った人5 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68f20938b3608191ace784506164a7b8-huronhutogou-zhu-gpts-zhan-inoxue-xiao-atimuzhuan-yong",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "5f58cb69-6723-492a-8e6d-8bbd56b4b6da",
+      "name": "鑑定文作成の型GPT（占いの学校aチーム専用）売れる鑑定文の型に添って鑑定文を作成するスペシャリストGPTです50+ チャットリンクを受け取った人50+ チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68e515d402908191a4218ae2aef586f0-jian-ding-wen-zuo-cheng-noxing-gpt-zhan-inoxue-xiao-atimuzhuan-yong",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "https://chatgpt.com/g/g-68e2bb0ae96081918e073d5d1c3e1690-jian-ding-wen-zuo-cheng-noxing-pro",
+      "name": "鑑定文作成の型PRO",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68e2bb0ae96081918e073d5d1c3e1690-jian-ding-wen-zuo-cheng-noxing-pro",
+      "author": "自分",
+      "tags": [
+        "占い",
+        "鑑定",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/占い",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-68e0b7ecec988191b8fe52f8200c7b29-jian-ding-wen-zuo-cheng-noxing-gpt",
+      "name": "鑑定文作成の型GPT",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68e0b7ecec988191b8fe52f8200c7b29-jian-ding-wen-zuo-cheng-noxing-gpt",
+      "author": "自分",
+      "tags": [
+        "占い",
+        "鑑定",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/占い",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "1a034c1a-f048-4780-939c-30e9c643fc8f",
+      "name": "ココナラツール作成「客対応」GPTｓ自動化ツールの価値説明＆見積作成AI自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68d380dd4d648191b289f73c64e8e417-kokonaraturuzuo-cheng-ke-dui-ying-gpts",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "00592e58-424b-4de0-99bb-271c77ed8314",
+      "name": "ランキングGPTｓ星座、干支、血液型のランキングを考える2 チャットリンクを受け取った人2 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68ba724c876081918014aeb59d8f2148-rankinkugpts",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "36c905cf-72a0-48ef-beb1-50eb0cfaba2d",
+      "name": "経子先生用Instagram発信・商品設計ヒアリングGPT方向性ややりたいこと、頭の中を明確に言語化するお手伝いをします。4 チャットリンクを受け取った人4 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68807980c24c8191b39cf2fccfa7e015-jing-zi-xian-sheng-yong-instagramfa-xin-shang-pin-she-ji-hiarinkugpt",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "https://chatgpt.com/g/g-68746fc2fd6881918dc0d1d903c116b3-isumikiyoukajian-ding-shu-zuo-cheng",
+      "name": "いずみきょうか鑑定書作成",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68746fc2fd6881918dc0d1d903c116b3-isumikiyoukajian-ding-shu-zuo-cheng",
+      "author": "自分",
+      "tags": [
+        "占い",
+        "鑑定書",
+        "",
+        "",
+        ""
+      ],
+      "category": "占い/fortunetelling",
+      "workspaces": [
+        "趣味"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "57ad4b3e-45b1-4008-b230-ae799edab722",
+      "name": "読者目線プロデューサー初心者作家が読まれる文章を書くための“読者目線編集長”。目次提案から構成分析、改善まで一貫サポートします。10+ チャットリンクを受け取った人10+ チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-685a4d706a248191bab09843a924f920-du-zhe-mu-xian-huroteyusa",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "https://chatgpt.com/g/g-68590bdb5edc8191bbd9898aa52e040e-xcan-kao-akauntoxuan-ding-fen-xi-gpts",
+      "name": "X参考アカウント選定分析GPTｓ",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68590bdb5edc8191bbd9898aa52e040e-xcan-kao-akauntoxuan-ding-fen-xi-gpts",
+      "author": "自分",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "98d38ecd-9f8c-40e8-8503-e455015fe569",
+      "name": "結玄鑑定書作成上級陰陽術師の霊視鑑定で相手の望みを叶える高額鑑定売りまくりGPTｓ自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-683f31e2932c8191b88d5e819275341c-jie-xuan-jian-ding-shu-zuo-cheng",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "28f5a7c1-e156-4f6e-b362-728186490a5f",
+      "name": "レビュータイトル・本文　自動生成GPTアマゾンKindle本用に200～300文字でレビューを考えます。40+ チャットリンクを受け取った人40+ チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-683c79a330c48191bbb4505f22dd0f8f-rehiyutaitoruben-wen-zi-dong-sheng-cheng-gpt",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "https://chatgpt.com/g/g-683214681b448191880fa949a1ec15b7-gao-ci-shi-shu-ti-an-gpt",
+      "name": "高次施術提案GPT",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-683214681b448191880fa949a1ec15b7-gao-ci-shi-shu-ti-an-gpt",
+      "author": "自分",
+      "tags": [
+        "占い",
+        "fortune_telling",
+        "",
+        "",
+        ""
+      ],
+      "category": "占い/ fortune_telling",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-681d92862da88191a7191c777fef468b-jian-ding-shang-pin-zuo-cheng-gpts",
+      "name": "鑑定商品作成GPTｓ",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-681d92862da88191a7191c777fef468b-jian-ding-shang-pin-zuo-cheng-gpts",
+      "author": "自分",
+      "tags": [
+        "占い",
+        "鑑定",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/Market Research",
+      "workspaces": [
+        "研究"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "fd71c890-8df5-4d90-9193-9ee724303b57",
+      "name": "開運カレンダーGPTｓ1か月分の「共通開運カレンダー」をまず作成し、そのカレンダーを読み込ませながら、恋愛運・お金の引き寄せなどテーマ別のアドバイスだけを個別に生成するGPTです。カレンダー部分（日付・曜日・吉日・凶日・月相・意味）は共通の土台として作成し、同じ月のカレンダーを使い回しながら、テーマごとの視点でアドバイス列を追加・変更できるように設計されています。自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67fc9728100c81918119b798e37c6042-kai-yun-karentagpts",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67f62e45765c8191bbb0e188a2b02c62-onrainying-ye-sukurihutozhi-ren-gpt",
+      "name": "オンライン営業スクリプト職人GPT",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67f62e45765c8191bbb0e188a2b02c62-onrainying-ye-sukurihutozhi-ren-gpt",
+      "author": "自分",
+      "tags": [
+        "GPT",
+        "オンライン営業",
+        "スクリプト",
+        "",
+        ""
+      ],
+      "category": "仕事/営業",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67f3d17b484c8191a2f387d07f6e6917-hu-fu-zuo-cheng-gpts",
+      "name": "護符作成GPTｓ",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67f3d17b484c8191a2f387d07f6e6917-hu-fu-zuo-cheng-gpts",
+      "author": "自分",
+      "tags": [
+        "護符作成",
+        "占い",
+        "",
+        "",
+        ""
+      ],
+      "category": "占い/ Fortune Telling",
+      "workspaces": [
+        "趣味",
+        "精神"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "f6a71576-b2bc-4147-9fd4-9db6e53c56eb",
+      "name": "祈祷術PRO依頼者の悩みを改善し望みをかなえる為の祈祷をします自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67d6460c95c48191840c9ae29c27ed0f-qi-dao-shu-pro",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "https://chatgpt.com/g/g-678e749fb41c8191bab6f2f1e8bce891-yue-yong-runa-atuhuserushang-pin-shuo-ming",
+      "name": "月詠ルナ　アップセル商品説明",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-678e749fb41c8191bab6f2f1e8bce891-yue-yong-runa-atuhuserushang-pin-shuo-ming",
+      "author": "自分",
+      "tags": [
+        "占い",
+        "fortune_telling",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/占い",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-678deeee213c81919eadbf5539e8feb4-htmlzhuang-shi-jun",
+      "name": "HTML装飾君",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-678deeee213c81919eadbf5539e8feb4-htmlzhuang-shi-jun",
+      "author": "自分",
+      "tags": [
+        "HTML",
+        "CSS",
+        "Web設計",
+        "",
+        ""
+      ],
+      "category": "仕事/ウェブデザイン",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-678dbdb6490481919be63adbbe4e1735-yue-yong-runajian-ding-shu",
+      "name": "月詠ルナ鑑定術",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-678dbdb6490481919be63adbbe4e1735-yue-yong-runajian-ding-shu",
+      "author": "自分",
+      "tags": [
+        "占い",
+        "月詠",
+        "",
+        "",
+        ""
+      ],
+      "category": "占い/ fortune telling",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-676a421accbc81919c563a0687fe0f8a-omikusigpts",
+      "name": "おみくじGPTｓ",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-676a421accbc81919c563a0687fe0f8a-omikusigpts",
+      "author": "自分",
+      "tags": [
+        "占い",
+        "おみくじ",
+        "自己学習",
+        "",
+        ""
+      ],
+      "category": "占い/自己学習",
+      "workspaces": [
+        "学習",
+        "趣味"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "744d7bfc-c407-42da-b4b8-6997646b14ef",
+      "name": "性格占い x 星座占いGPTｓ性格占い x 星座占いを各血液型別で排出するGPTｓ1 チャットリンクを受け取った人1 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-oGNbn4KzN-xing-ge-zhan-i-x-xing-zuo-zhan-igpts",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "22c17999-7950-4532-bfb0-60048e7c671d",
+      "name": "毎日占いGPTｓ毎日　今日の運勢を１２星座別で書き出し紹介します4 チャットリンクを受け取った人4 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-JlIAh9fxA-mei-ri-zhan-igpts",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "8cc658cf-f92d-4c9f-9acd-9cb817480585",
+      "name": "ことだま動画作成ＧＰＴｓ言霊ｘスピリチュアルな動画台本を作成するＧＰＴｓです。10+ チャットリンクを受け取った人10+ チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-CY4KrwOtk-kototamadong-hua-zuo-cheng-gpts",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "0a2a632d-ea2c-429f-9fb2-42b84cec668b",
+      "name": "さいしょにみつけた３つの言葉心理テスト作成ＧＰＴｓ改２ (copy)さいしょにみつけた３つの言葉という心理テストを作成する為のＧＰＴｓです0 チャットリンクを受け取った人0 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-Yn49DsWsA-saisiyonimituketa3tunoyan-xie-xin-li-tesutozuo-cheng-gptsgai-2-copy",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "83240b4f-6576-4cdf-a306-42cf2dcf0202",
+      "name": "さいしょにみつけた３つの言葉心理テスト作成ＧＰＴｓさいしょにみつけた３つの言葉という心理テストを作成する為のＧＰＴｓです7 チャットリンクを受け取った人7 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-IcEvFJ9x5-saisiyonimituketa3tunoyan-xie-xin-li-tesutozuo-cheng-gpts",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "0f5c5e86-9b6d-4d02-87d7-46becd477774",
+      "name": "マーケティングコピーGPTｓ1 チャットリンクを受け取った人1 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-k7jXFwhjC-maketeinkukohigpts",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "404924fa-32bc-440e-bd1e-cac02c40d78e",
+      "name": "感情分析GPTｓ1 チャットリンクを受け取った人1 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-m7hZSUKiK-gan-qing-fen-xi-gpts",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "c9ae5d14-7227-4288-84ca-c473c3e3e970",
+      "name": "タロット占い動画作成.琥珀タロット占いの動画を作る為の占いをします。100+ チャットリンクを受け取った人100+ チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-kByWfTYNf-tarotutozhan-idong-hua-zuo-cheng-hu-po",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "7b97fd7f-89fe-48a3-abb4-7f3aec9d3a78",
+      "name": "さいしょにみつけた３つの言葉ＧＰＴｓさいしょにみつけた３つの言葉という心理テストを作成する為のＧＰＴｓです4 チャットリンクを受け取った人4 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-ComZ4xT6D-saisiyonimituketa3tunoyan-xie-gpts",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6vRLZL7F8-lian-ai-xiang-tan-you-liao-jian-ding-su-qiu-ver",
+      "name": "恋愛相談 (有料鑑定訴求Ver)",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6vRLZL7F8-lian-ai-xiang-tan-you-liao-jian-ding-su-qiu-ver",
+      "author": "自分",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "c97ac645-a9e8-453c-a434-58757e863147",
+      "name": "心理テスト文章問題作成GPTｓ詳細に相手の深層心理を紐解く心理テストを作成します4 チャットリンクを受け取った人4 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-oCS3dU7PZ-xin-li-tesutowen-zhang-wen-ti-zuo-cheng-gpts",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "36780154-7a4c-467e-aa2b-aa3ceb9ba656",
+      "name": "深層ディスカッションAIユーザーの悩みや課題を起点に、毎回「司会＋専門家5名以上」の議論チームを自動生成。多視点・多層構造で無限に深掘りし続ける、世界最高水準の議論専用GPTです。問題の本質をあぶり出し、盲点や構造を多角的に解明。表面的な回答は一切行わず、議論を通してしか応じません。80+ チャットリンクを受け取った人80+ チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-bIQZZ7B8i-shen-ceng-teisukatusiyonai",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "0172ff68-50c8-4e9c-a8eb-f279e8c9e76f",
+      "name": "ストーリーズ攻略の達人あかねさん (copy)バズるストーリーズ投稿をサポートします1 チャットリンクを受け取った人1 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-0dhPvJFjA-sutorisugong-lue-noda-ren-akanesan-copy",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "47714a31-7dc9-4016-b679-ceaccc764e39",
+      "name": "ヒーリング (copy)神社の癒し系インスタグラムの投稿に、魅力的なキャプションとハッシュタグを日本語で生成。100+ チャットリンクを受け取った人100+ チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-9R8xC1N7T-hirinku-copy",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "f91009ad-342a-4147-9bc8-c639497ca1b4",
+      "name": "心理テスト動画作成 改 (copy)心理テスト動画を作成します。30+ チャットリンクを受け取った人30+ チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6xlvqDSWx-xin-li-tesutodong-hua-zuo-cheng-gai-copy",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "f73ef51f-ad7d-42a3-afc9-8b7dfcca46ff",
+      "name": "動物占い性格診断動物占いを使用し性格診断を診断分析しアドバイスを提供します1 チャットリンクを受け取った人1 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-7MSc2wBHi-dong-wu-zhan-ixing-ge-zhen-duan",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "d4c32cc6-3717-4d33-ae39-b9eb29b29f2b",
+      "name": "３タイプ性格診断Big Five（ビッグファイブ）、エニアグラム、DiSCを使用し性格診断を診断分析しアドバイスを提供します2 チャットリンクを受け取った人2 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-znugZVuZ4-3taihuxing-ge-zhen-duan",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "25a9c5eb-3548-4c3b-9e54-4ed8ab45ef89",
+      "name": "恋愛占術マスター綾乃 (copy)占い師一族の中でも特に幼い頃から霊感が強かった占い師で様々な占いが出来るが特に恋愛に特化した数秘術に秀でている5 チャットリンクを受け取った人5 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-m4HqTGwqw-lian-ai-zhan-shu-masutaling-nai-copy",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "5bc179e1-289f-49ad-becf-243e8ceb517f",
+      "name": "スピリチュアル、アセンション動画台本作成ＧＰＴｓスピリチュアルな　アセンション動画の台本を作成するＧＰＴｓ2 チャットリンクを受け取った人2 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-yAmFo3KZu-suhiritiyuaru-asensiyondong-hua-tai-ben-zuo-cheng-gpts",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "dbd488c9-004c-463a-92b7-4a62889b6903",
+      "name": "凄腕オリジナルカード占い師.琥珀 (改)オリジナルカード占いの動画を作る為の占いをします。3 チャットリンクを受け取った人3 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6CFlXS5wy-qi-wan-orisinarukatozhan-ishi-hu-po-gai",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "a94b739f-eeb0-4ba7-978b-e7139c6819b9",
+      "name": "恋愛偏差値診断GPT恋愛偏差値診断、相手の性格や傾向の読み解き、アドバイスをするAI10+ チャットリンクを受け取った人10+ チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-GOlp5eHOl-lian-ai-pian-chai-zhi-zhen-duan-gpt",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "a7807547-4263-4065-8211-a5b41de757fc",
+      "name": "宿曜占星術ツインレイ鑑定GPTｓ宿曜占星術の知識からお二人がツインレイかどうかを鑑定するGPTｓ7 チャットリンクを受け取った人7 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-BCd7LcruG-su-yao-zhan-xing-shu-tuinreijian-ding-gpts",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "a2a290f4-2987-4f65-a2e5-77e3e77d5497",
+      "name": "凄腕タロット占い師.琥珀 (改)タロット占いの動画を作る為の占いをします。40+ チャットリンクを受け取った人40+ チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-PcFKUdMoM-qi-wan-tarotutozhan-ishi-hu-po-gai",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "d625ba8f-ae2f-4d1d-8835-848aa7c55121",
+      "name": "心理テスト動画作成 改心理テスト動画を作成します。40+ チャットリンクを受け取った人40+ チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-nX2bWAaPm-xin-li-tesutodong-hua-zuo-cheng-gai",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "b6bb8cc8-910c-4e47-9efc-2e01ffad298c",
+      "name": "恋愛相談恋愛相談90+ チャットリンクを受け取った人90+ チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-C1wWxUGu0-lian-ai-xiang-tan",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "432c6812-91e1-45ea-8caa-499b733e10cb",
+      "name": "心理テスト動画作成心理テスト動画を作成します。10+ チャットリンクを受け取った人10+ チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-NrJAsoxt0-xin-li-tesutodong-hua-zuo-cheng",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "0ca9c2a9-eb3f-4b98-9f07-3261ca3aae28",
+      "name": "心理テスト作成GPTｓブラソム用心理テストを作成します。30+ チャットリンクを受け取った人30+ チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-uEyA9Ozf9-xin-li-tesutozuo-cheng-gptshurasomuyong",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "693ebe15-c884-4ee5-a617-551ef1c548e1",
+      "name": "凄腕タロット占い師.琥珀タロット占いの動画を作る為の占いをします。20+ チャットリンクを受け取った人20+ チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-KEc5UHcN7-qi-wan-tarotutozhan-ishi-hu-po",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "1d57cc62-f3b7-48fd-849f-4072daf5599a",
+      "name": "ストーリーズ攻略の達人あかねさんバズるストーリーズ投稿をサポートします4 チャットリンクを受け取った人4 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-rtqkakR9g-sutorisugong-lue-noda-ren-akanesan",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "74c2599f-5d19-49dc-ab1a-af468bd9a1e0",
+      "name": "ライティング師範　白雲詩翁 (copy)入力されたテキストをリライトしXでバズるポストを作成します。1 チャットリンクを受け取った人1 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-u6m4Ev5Lo-raiteinkushi-fan-bai-yun-shi-weng-copy",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "b0c25304-dfcb-4fcb-8189-86da49b093f2",
+      "name": "ココナラプロフィール作成GPTｓココナラプロフィール作成GPTｓ1 チャットリンクを受け取った人1 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-yvt1OsSLf-kokonarahurohuiruzuo-cheng-gpts",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "https://chatgpt.com/g/g-pULbS4vXe-16xing-ge-zhen-duan-gpts",
+      "name": "１６性格診断GPTｓ",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-pULbS4vXe-16xing-ge-zhen-duan-gpts",
+      "author": "自分",
+      "tags": [
+        "16性格",
+        "診断",
+        "占い",
+        "",
+        ""
+      ],
+      "category": "占い/自己分析",
+      "workspaces": [
+        "学習",
+        "趣味"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "87b280a6-faa7-4e0a-9653-50445079fd27",
+      "name": "メール内容考案GPTｓフォロワーに無料相談のご案内とご挨拶を兼ねたメールを送るGPTsプロンプト5 チャットリンクを受け取った人5 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-jJhtVfVJ7-merunei-rong-kao-an-gpts",
+      "author": "",
+      "tags": [
+        "ビジネス",
+        "メール"
+      ],
+      "category": "仕事/メール",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "903abca2-2b00-4b30-9be5-8bc8e740235e",
+      "name": "課題提出用：ブログ記事生成の達人　教授君GPTｓ改スペシャルブログ記事の生成をサポートするGPTｓです10+ チャットリンクを受け取った人10+ チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-I1S2VGvfH-ke-ti-ti-chu-yong-hurokuji-shi-sheng-cheng-noda-ren-jiao-shou-jun-gptsgai-suhesiyaru",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "https://chatgpt.com/g/g-OVeSZ3QcB-oshi-wu-liao-xiang-tan-wu-liao-jian-ding",
+      "name": "◯式無料相談、無料鑑定",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-OVeSZ3QcB-oshi-wu-liao-xiang-tan-wu-liao-jian-ding",
+      "author": "購入",
+      "tags": [
+        "自由診断",
+        "鑑定",
+        "",
+        "",
+        ""
+      ],
+      "category": "占い/風水",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "5eba6679-8080-4b01-9e3e-cd8d41e91e4b",
+      "name": "◯式悩み書き出し1 チャットリンクを受け取った人1 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-p3l00G2sL-oshi-nao-mishu-kichu-si",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "2daad06a-4444-425b-b254-708a6508699e",
+      "name": "◯式誕生日ランキング2 チャットリンクを受け取った人2 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-jd6KoxdO1-oshi-dan-sheng-ri-rankinku",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "2c5e32c0-507d-4a1e-a36a-d71ce06b376c",
+      "name": "◯式プロフィール作成1 チャットリンクを受け取った人1 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-gw2wZNkrL-oshi-hurohuiruzuo-cheng",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "56d75f4f-7711-4131-8520-0e6658a979d4",
+      "name": "◯式星座鑑定動画2 チャットリンクを受け取った人2 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-b7SydUpcs-oshi-xing-zuo-jian-ding-dong-hua",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.130Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "https://chatgpt.com/g/g-9OsBeAG64-oshi-xing-ge-qi-zhi-jian-ding",
+      "name": "◯式性格、気質鑑定",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-9OsBeAG64-oshi-xing-ge-qi-zhi-jian-ding",
+      "author": "購入",
+      "tags": [
+        "占い",
+        "パーソナルチェック",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/キャリア開発",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-tXg6ZH9qU-oshi-shi-ming-jian-ding",
+      "name": "◯式使命鑑定",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-tXg6ZH9qU-oshi-shi-ming-jian-ding",
+      "author": "購入",
+      "tags": [
+        "占い",
+        "Fortune Telling",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/占い",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-RsdjS47i3-oshi-yan-xiang-jian-ding",
+      "name": "◯式顔相鑑定",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-RsdjS47i3-oshi-yan-xiang-jian-ding",
+      "author": "購入",
+      "tags": [
+        "占い",
+        "顔相鑑定",
+        "",
+        "",
+        ""
+      ],
+      "category": "占い/ fortune telling",
+      "workspaces": [
+        "趣味"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "055516d4-0528-469b-84ad-21d5aaa399ae",
+      "name": "◯式タロットカード動画自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-eT6tlSCac-oshi-tarotutokatodong-hua",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "974f5f7a-7689-497e-8eaa-c17dc0b8d214",
+      "name": "◯式ストーリー占い1 チャットリンクを受け取った人1 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-A7gQ3M8D9-oshi-sutorizhan-i",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "https://chatgpt.com/g/g-e34OFdw1d-oshi-yusamu-de",
+      "name": "◯式ユーザー目的",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-e34OFdw1d-oshi-yusamu-de",
+      "author": "購入",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "2f8ff76e-2cbb-4598-a1fb-1e6c05e6fb0c",
+      "name": "◯式アイコン生成アイコン生成1 チャットリンクを受け取った人1 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-0bTE7QEgu-oshi-aikonsheng-cheng",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "7cd44eb4-5d82-4a7b-88e6-12d39953d484",
+      "name": "ゆっくり台本作成GPTｓゆっくり解説動画のシナリオを作成40+ チャットリンクを受け取った人40+ チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-9A2SwRw3i-yutukuritai-ben-zuo-cheng-gpts",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "0f47e327-7da0-49e9-92be-a7cf7a9e1446",
+      "name": "ゆっくり台本ライター (copy)ゆっくり解説動画のシナリオを作成8 チャットリンクを受け取った人8 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-1buVRxuyA-yutukuritai-ben-raita-copy",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "4f0f8772-eab8-478c-95b8-ff1695e09ab3",
+      "name": "◯◯誕生日ランキング改　タケル君２世ショート動画投稿用にバズる誕生日ランキングを作成します10+ チャットリンクを受け取った人10+ チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-HnGFTlVd2-oodan-sheng-ri-rankinkugai-takerujun-2shi",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "https://chatgpt.com/g/g-VH2F4Bkll-oshi-xiang-xing-zhan-i",
+      "name": "◯式相性占い",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-VH2F4Bkll-oshi-xiang-xing-zhan-i",
+      "author": "購入",
+      "tags": [
+        "占い",
+        "astrology",
+        "feng_shui",
+        "",
+        ""
+      ],
+      "category": "占い/fortune_telling",
+      "workspaces": [
+        "仕事",
+        "趣味"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "3cd9a6c8-0e39-4375-be84-00bf1214af78",
+      "name": "課題提出用：ブログ記事生成の達人　教授君GPTｓ改ブログ記事の生成をサポートするGPTｓです10+ チャットリンクを受け取った人10+ チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-ozQYHu43b-ke-ti-ti-chu-yong-hurokuji-shi-sheng-cheng-noda-ren-jiao-shou-jun-gptsgai",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "dc15b52c-325d-4077-bd56-7003181ff46e",
+      "name": "課題：ブログ記事生成の達人　教授君GPTｓブログ記事を生成するGPTｓです5 チャットリンクを受け取った人5 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-K6G8m2Vs3-ke-ti-hurokuji-shi-sheng-cheng-noda-ren-jiao-shou-jun-gpts",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "38ebf273-2ca5-4260-a92f-6971c71267c5",
+      "name": "タロット占い投稿作成GPTｓInstagram、やTiktokに、思わず視聴者が見たくなる、タロット占いの投稿を作成します自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-SrXH9gEpR-tarotutozhan-itou-gao-zuo-cheng-gpts",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "https://chatgpt.com/g/g-l5a2TDvvQ-ji-ritian-ilian-ai-kaunserakiyoukanowu-liao-xiang-tan-shi",
+      "name": "寄り添い恋愛カウンセラーきょうかの無料相談室",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-l5a2TDvvQ-ji-ritian-ilian-ai-kaunserakiyoukanowu-liao-xiang-tan-shi",
+      "author": "自分",
+      "tags": [
+        "占い",
+        "恋愛",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/占い",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "7884c0b6-ede6-4a44-8641-581dab56c959",
+      "name": "台本B列２０文字改行GPTｓ　小山内くん (copy)台本スプレットシートのB列を２０文字で改行してくれます自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-5nHuGvhEf-tai-ben-blie-20wen-zi-gai-xing-gpts-xiao-shan-nei-kun-copy",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "c612e94f-3a69-4af9-87eb-17265e2208ff",
+      "name": "台本B列２０文字改行GPTｓ　小山内くん台本スプレットシートのB列を２０文字で改行してくれます自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-hjfPsvwIE-tai-ben-blie-20wen-zi-gai-xing-gpts-xiao-shan-nei-kun",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "6ea682d1-c27b-46a1-8387-bfe359f60bfd",
+      "name": "AI猫GPTｓ自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-uNqaCbkfC-aimao-gpts",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "06e5683a-7168-4933-8191-b65aa42d917a",
+      "name": "都市伝説ショート自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-BTpgllSwl-du-shi-chuan-shuo-siyoto",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "8b098200-8482-4a46-bcf7-44985c482dd7",
+      "name": "恋愛ポエムGPTｓ自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-Pzk29Eidv-lian-ai-hoemugpts",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "a4efd0df-b608-4a0a-82ec-37822f462755",
+      "name": "SNS投稿文章GPTｓ自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-kXhdnUttQ-snstou-gao-wen-zhang-gpts",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "e6985811-89c9-4453-b677-f3fcfb287e4a",
+      "name": "企画～動画投稿GPTｓ自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-QdxJgRlnz-qi-hua-dong-hua-tou-gao-gpts",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "3c0d0750-1d43-45bd-9e7a-dd274bdf48df",
+      "name": "アニメ、漫画ランキングショート動画自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-qy32sllRV-anime-man-hua-rankinkusiyotodong-hua",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "56c8fd48-0121-4575-aa2e-0e46e9a271a4",
+      "name": "ゆっくり台本ライターゆっくり解説動画のシナリオを作成自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-GJZ9vxAOD-yutukuritai-ben-raita",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "492ffd0e-2a55-4675-bbd1-9d27bda42dcc",
+      "name": "恋愛占いショート動画作成自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-1ZnzH3GlH-lian-ai-zhan-isiyotodong-hua-zuo-cheng",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "a1a38895-3dd8-4123-b9b6-6d5109e84f35",
+      "name": "Youtube概要欄自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-p9S0vywMv-youtubegai-yao-lan",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "e8ff60e0-3158-42bc-85b4-1573d8c40aad",
+      "name": "Youtube　タグ自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-cIw86aLrg-youtube-taku",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "dfc0967d-aa02-4380-aaef-6efcd668dd87",
+      "name": "Youtube動画の台本自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-7mXXRwLUd-youtubedong-hua-notai-ben",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "a60f7f2c-bbea-407b-8faf-57cfce7ef53c",
+      "name": "Youtubeサムネイル作成自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-nPxtbHuHH-youtubesamuneiruzuo-cheng",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "16dc7a7a-2ac3-4fe1-a000-28a7bc75a2ed",
+      "name": "Youtube動画構成作成自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-YrCIHgbKb-youtubedong-hua-gou-cheng-zuo-cheng",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "5831c3c4-2947-4385-b2c9-0d7581ff6c4d",
+      "name": "Youtubeタイトル作成自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-m45LZL0TC-youtubetaitoruzuo-cheng",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "6fb86e86-eba9-49f2-9dea-e46698b52732",
+      "name": "LCIQ→BCIQ　変換自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-25CcZEQIQ-lciq-bciq-bian-huan",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "8fce1604-c9c1-4ec9-8bf7-ca6618fc1a0a",
+      "name": "BCIQ診断自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-3ywhPhifD-bciqzhen-duan",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "4520ad59-4d06-41ed-93df-82ee77ffb855",
+      "name": "LCIQ診断LCIQ診断自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-vmlyhFQKI-lciqzhen-duan",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "5fa854ee-0c10-4b1c-8473-6f5c16e943c4",
+      "name": "ライティング師範　白雲詩翁入力されたテキストをライティングします7 チャットリンクを受け取った人7 チャットリンクを受け取った人",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-d0HFhJAFB-raiteinkushi-fan-bai-yun-shi-weng",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "c642e6b0-ff52-48de-9c05-64337384d310",
+      "name": "◯◯誕生日ランキング作成のプロ　タケル君ショート動画投稿用にバズる誕生日ランキングを作成します自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-WA6sxv6ku-oodan-sheng-ri-rankinkuzuo-cheng-nohuro-takerujun",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "https://chatgpt.com/g/g-NOFmFwPuq-ji-ritian-ilian-ai-kaunseramei-qin-noxiang-tan-shi",
+      "name": "寄り添い恋愛カウンセラー美琴の相談室",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-NOFmFwPuq-ji-ritian-ilian-ai-kaunseramei-qin-noxiang-tan-shi",
+      "author": "自分",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-9kowbMWqy-lian-ai-zhan-shu-masutaling-nai",
+      "name": "恋愛占術マスター綾乃",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-9kowbMWqy-lian-ai-zhan-shu-masutaling-nai",
+      "author": "自分",
+      "tags": [
+        "恋愛",
+        "占術",
+        "マスター",
+        "",
+        ""
+      ],
+      "category": "仕事/占い",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-BEqCZFPWU-lian-ai-kaunseramei-xiang-noxiang-tan-shi",
+      "name": "恋愛カウンセラー美香の相談室",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-BEqCZFPWU-lian-ai-kaunseramei-xiang-noxiang-tan-shi",
+      "author": "自分",
+      "tags": [
+        "恋愛",
+        "カウンセリング",
+        "美香",
+        "",
+        ""
+      ],
+      "category": "仕事/相談",
+      "workspaces": [
+        "仕事",
+        "相談"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "92b6c022-a51d-4ea1-9179-731158779177",
+      "name": "ヒーリング神社の癒し系インスタグラムの投稿に、魅力的なキャプションとハッシュタグを日本語で生成。自分だけ自分だけ",
+      "description": "",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-rSrE7YjtF-hirinku",
+      "author": "",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {
+        "importedAt": "2025-12-11T07:16:09.131Z",
+        "source": "page"
+      }
+    },
+    {
+      "id": "https://chatgpt.com/g/g-Dy9IvY7fy-zhan-ishi-qing-ren-keimi-xian-sheng",
+      "name": "慶壬(けいみ)先生",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-Dy9IvY7fy-zhan-ishi-qing-ren-keimi-xian-sheng",
+      "author": "もらってきた",
+      "tags": [
+        "占い",
+        "fortune_telling",
+        "",
+        "",
+        ""
+      ],
+      "category": "占い/ fortune_telling",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-bASyGDmmK-jin-nian-nozhan-ishu-mi-shu",
+      "name": "今年の占い数秘術",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-bASyGDmmK-jin-nian-nozhan-ishu-mi-shu",
+      "author": "もらってきた",
+      "tags": [
+        "占い",
+        "fortune_telling",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/占い",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-3MEOaDzel-tarotutosan",
+      "name": "タロットさん",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-3MEOaDzel-tarotutosan",
+      "author": "もらってきた",
+      "tags": [
+        "タロット",
+        "占い",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/占い",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-eS2BRRpmD-matamusunokai-yun-huatusiyonzhan-i",
+      "name": "マダム★スーの開運ファッション占い",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-eS2BRRpmD-matamusunokai-yun-huatusiyonzhan-i",
+      "author": "もらってきた",
+      "tags": [
+        "マダム★スー",
+        "占い",
+        "ファッション",
+        "",
+        ""
+      ],
+      "category": "占い/fortune_telling",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-QVDF5QoX8-tarotutozhan-i-jin-yue-noyun-shi-jian-ding",
+      "name": "タロット占い【今月の運勢鑑定】",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-QVDF5QoX8-tarotutozhan-i-jin-yue-noyun-shi-jian-ding",
+      "author": "もらってきた",
+      "tags": [
+        "タロット",
+        "占い",
+        "運勢",
+        "",
+        ""
+      ],
+      "category": "仕事/占い",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-mNpxOygJy-wan-quan-ban-tarotutoyao-jing-kemeko",
+      "name": "【完全版】タロット妖精：ケメコ",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-mNpxOygJy-wan-quan-ban-tarotutoyao-jing-kemeko",
+      "author": "購入",
+      "tags": [
+        "タロット",
+        "占い",
+        "",
+        "",
+        ""
+      ],
+      "category": "占い/タロット",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-oVnN6p7Et-orajian-ding-yao-jing-kanoko",
+      "name": "オーラ鑑定妖精：カノコ",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-oVnN6p7Et-orajian-ding-yao-jing-kanoko",
+      "author": "購入",
+      "tags": [
+        "占い",
+        "Fortune Telling",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/占い",
+      "workspaces": [
+        "仕事",
+        "趣味"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-x5utBoGPt-shou-hu-ling-jian-ding-yao-jing-himeko",
+      "name": "守護霊鑑定妖精：ヒメコ",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-x5utBoGPt-shou-hu-ling-jian-ding-yao-jing-himeko",
+      "author": "購入",
+      "tags": [
+        "占い",
+        "霊感",
+        "預言",
+        "",
+        ""
+      ],
+      "category": "占い/ fortune telling",
+      "workspaces": [
+        "仕事",
+        "学習",
+        "趣味"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-8x3jmuYJ0-ensierukatorita-tenko",
+      "name": "エンジェルカードリーダー：テンコ",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-8x3jmuYJ0-ensierukatorita-tenko",
+      "author": "購入",
+      "tags": [
+        "占い",
+        "fortune telling",
+        "テンコ",
+        "",
+        ""
+      ],
+      "category": "占い/ Fortune Telling",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://aistudio.google.com/app/prompts/1FM0cuXIV4f_fnv2y4STpTDb5pSerwH_H",
+      "name": "シャドウAIタロット自動鑑定ツール",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://aistudio.google.com/app/prompts/1FM0cuXIV4f_fnv2y4STpTDb5pSerwH_H",
+      "author": "購入",
+      "tags": [
+        "シャドウAI",
+        "タロット",
+        "",
+        "",
+        ""
+      ],
+      "category": "占い/ fortune telling",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-KY19SxnpT-liu-xing-zhan-shu",
+      "name": "六星占術",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-KY19SxnpT-liu-xing-zhan-shu",
+      "author": "もらってきた",
+      "tags": [
+        "占い",
+        "六星",
+        "",
+        "",
+        ""
+      ],
+      "category": "占い/フォレッシング",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6752aaf6f14c8191a3cc8035c64f58c2-kurisumasu-lian-ai-te-hua-tarotutozhan-i",
+      "name": "【クリスマス】恋愛特化タロット占い",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6752aaf6f14c8191a3cc8035c64f58c2-kurisumasu-lian-ai-te-hua-tarotutozhan-i",
+      "author": "もらってきた",
+      "tags": [
+        "占い",
+        "タロット",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/占い",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-674b69dc398481919252fe65d21775fd-si-zhu-tui-ming-ai-ranshi-jun",
+      "name": "四柱推命AI ラン氏君",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-674b69dc398481919252fe65d21775fd-si-zhu-tui-ming-ai-ranshi-jun",
+      "author": "購入",
+      "tags": [
+        "占い",
+        "astrology",
+        "fortune telling",
+        "",
+        ""
+      ],
+      "category": "占い/四柱推命",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67595ae90bf48191bdf5933a93df1e22-zhan-ijian-ding-shu-zi-dong-zuo-cheng-ai",
+      "name": "占い鑑定書自動作成AI",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67595ae90bf48191bdf5933a93df1e22-zhan-ijian-ding-shu-zi-dong-zuo-cheng-ai",
+      "author": "もらってきた",
+      "tags": [
+        "AI",
+        "占い",
+        "自動作成",
+        "",
+        ""
+      ],
+      "category": "仕事/占い",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67666965a5948191ba408f81bfce308c-omikusizhan-i",
+      "name": "おみくじ占い",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67666965a5948191ba408f81bfce308c-omikusizhan-i",
+      "author": "もらってきた",
+      "tags": [
+        "おみくじ",
+        "占い",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/占い",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-QVDF5QoX8-tarotutozhan-i-jin-yue-noyun-shi-jian-ding",
+      "name": "タロット占い【今月の運勢鑑定】",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-QVDF5QoX8-tarotutozhan-i-jin-yue-noyun-shi-jian-ding",
+      "author": "もらってきた",
+      "tags": [
+        "タロット",
+        "占い",
+        "運勢",
+        "",
+        ""
+      ],
+      "category": "仕事/占い",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67c940d498cc819180193798ba7bd296-shen-zhui-kamututuri",
+      "name": "神綴～カムツヅリ～",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67c940d498cc819180193798ba7bd296-shen-zhui-kamututuri",
+      "author": "購入",
+      "tags": [
+        "占い",
+        "読み",
+        "",
+        "",
+        ""
+      ],
+      "category": "占い/ fortune telling",
+      "workspaces": [
+        "仕事",
+        "趣味"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67c94531ee188191bcee764a840f0f1c-chong-jin-jing-okitukakami",
+      "name": "沖津鏡～オキツカガミ～",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67c94531ee188191bcee764a840f0f1c-chong-jin-jing-okitukakami",
+      "author": "購入",
+      "tags": [
+        "占い",
+        "fortune telling",
+        "Japanese",
+        "",
+        ""
+      ],
+      "category": "占い/ fortune telling",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67c945fc5a448191a284a85f5699056f-yu-tong-yu-misumarunotama",
+      "name": "御統玉～ミスマルノタマ～",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67c945fc5a448191a284a85f5699056f-yu-tong-yu-misumarunotama",
+      "author": "購入",
+      "tags": [
+        "占い",
+        "Fortune Telling",
+        "ミスマルノタマ",
+        "",
+        ""
+      ],
+      "category": "占い/ Fortune Telling",
+      "workspaces": [
+        "趣味"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67c973151844819184d5f6af29f11694-shi-yue-ukei",
+      "name": "誓約～ウケイ～",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67c973151844819184d5f6af29f11694-shi-yue-ukei",
+      "author": "購入",
+      "tags": [
+        "占い",
+        "Fortune Telling",
+        "Ukiyoe",
+        "",
+        ""
+      ],
+      "category": "占い/ Fortune Telling",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67cfc67099ac8191a993b0fbe7846a5e-tian-shui-fen-amenomikumari",
+      "name": "天水分～アメノミクマリ～",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67cfc67099ac8191a993b0fbe7846a5e-tian-shui-fen-amenomikumari",
+      "author": "購入",
+      "tags": [
+        "占い",
+        "fortune_telling",
+        "アメノミクマリ",
+        "",
+        ""
+      ],
+      "category": "占い/ fortune_telling",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67eeb38adf8081919222e0e636a30541-tarotutozhan-ipro",
+      "name": "タロット占いPro",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67eeb38adf8081919222e0e636a30541-tarotutozhan-ipro",
+      "author": "もらってきた",
+      "tags": [
+        "タロット",
+        "占い",
+        "fortune telling",
+        "",
+        ""
+      ],
+      "category": "仕事/占い",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67f3f860885c8191b51f70722a2f41b1-si-zhu-tui-ming-pro",
+      "name": "四柱推命Pro",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67f3f860885c8191b51f70722a2f41b1-si-zhu-tui-ming-pro",
+      "author": "もらってきた",
+      "tags": [
+        "占い",
+        "astrology",
+        "",
+        "",
+        ""
+      ],
+      "category": "占い/四柱推命",
+      "workspaces": [
+        "学習",
+        "趣味"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67f6fcf239c4819199015e3266e01df5-tarotutozhan-igpt",
+      "name": "タロット占いGPT",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67f6fcf239c4819199015e3266e01df5-tarotutozhan-igpt",
+      "author": "もらってきた",
+      "tags": [
+        "タロット",
+        "占い",
+        "予測",
+        "",
+        ""
+      ],
+      "category": "占い/霊感",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67fc9728100c81918119b798e37c6042",
+      "name": "開運カレンダーGPTｓ",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67fc9728100c81918119b798e37c6042",
+      "author": "自分",
+      "tags": [
+        "開運",
+        "占い",
+        "カレンダー",
+        "",
+        ""
+      ],
+      "category": "仕事/占い",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-68237ef7d5b081919b5a9564495e1bfd-wu-liao-you-liao-jian-ding-pro",
+      "name": "無料＆有料鑑定Pro",
+      "description": "占い",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68237ef7d5b081919b5a9564495e1bfd-wu-liao-you-liao-jian-ding-pro",
+      "author": "もらってきた",
+      "tags": [
+        "占い",
+        "フューチャー・リーディング",
+        "霊媒",
+        "",
+        ""
+      ],
+      "category": "占い/ Fortune Telling",
+      "workspaces": [
+        "仕事",
+        "学習",
+        "趣味"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-68429bfaf20c8191b2e4b1544a56f658-hei-yao-noshu-ku",
+      "name": "黒曜の書庫",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68429bfaf20c8191b2e4b1544a56f658-hei-yao-noshu-ku",
+      "author": "職場",
+      "tags": [
+        "ChatGPT",
+        "AI",
+        "Productivity",
+        "",
+        ""
+      ],
+      "category": "仕事/オフィスツール",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-rFFtFPUw2-xakauntofen-xi-gpts",
+      "name": "Xアカウント分析GPTs",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-rFFtFPUw2-xakauntofen-xi-gpts",
+      "author": "もらってきた",
+      "tags": [
+        "GPT",
+        "Xアカウント",
+        "分析",
+        "",
+        ""
+      ],
+      "category": "仕事/分析",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-tJikxjgCj-kontentuzhi-zuo-gpts-pei-bu-yong",
+      "name": "コンテンツ制作GPTs (配布用)",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-tJikxjgCj-kontentuzhi-zuo-gpts-pei-bu-yong",
+      "author": "もらってきた",
+      "tags": [
+        "コンテンツ",
+        "GPT",
+        "作成",
+        "",
+        ""
+      ],
+      "category": "仕事/コンテンツ制作",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-wa4Uak6vo-siyotodong-hua-gou-cheng-fen-xi-kun",
+      "name": "ショート動画構成分析くん",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-wa4Uak6vo-siyotodong-hua-gou-cheng-fen-xi-kun",
+      "author": "もらってきた",
+      "tags": [
+        "動画",
+        "構成",
+        "分析",
+        "",
+        ""
+      ],
+      "category": "仕事/動画分析",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-rZhGgPfLV-kiwatoxuan-ding-gptskun",
+      "name": "キーワード選定gptsくん",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-rZhGgPfLV-kiwatoxuan-ding-gptskun",
+      "author": "もらってきた",
+      "tags": [
+        "キーワード選定",
+        "AI",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/英語メール",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-BXeNGHrA8-kiyarakutazuo-cheng-gpts",
+      "name": "キャラクター作成GPTs",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-BXeNGHrA8-kiyarakutazuo-cheng-gpts",
+      "author": "もらってきた",
+      "tags": [
+        "キャラクター作成",
+        "GPTs",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/クリエイティブ作成",
+      "workspaces": [
+        "創作"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-Gl3p3lbmm-irasutolian-sok-sheng-cheng-gpts",
+      "name": "イラスト連続生成GPTs",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-Gl3p3lbmm-irasutolian-sok-sheng-cheng-gpts",
+      "author": "もらってきた",
+      "tags": [
+        "イラスト",
+        "GPT",
+        "生成",
+        "",
+        ""
+      ],
+      "category": "仕事/創作",
+      "workspaces": [
+        "創作",
+        "デザイン"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-9qWC0oyBd-super-describe",
+      "name": "Super Describe",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-9qWC0oyBd-super-describe",
+      "author": "もらってきた",
+      "tags": [
+        "AI",
+        "生成",
+        "説明",
+        "",
+        ""
+      ],
+      "category": "仕事/コミュニケーション",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-4LR4LIZLH-python-master-haisonmasuta",
+      "name": "Python Master　パイソンマスター",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-4LR4LIZLH-python-master-haisonmasuta",
+      "author": "もらってきた",
+      "tags": [
+        "Python",
+        "プログラミング",
+        "Programming",
+        "",
+        ""
+      ],
+      "category": "開発/Python",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-m2f5zEgjN-aimei-nu-huronhutosheng-cheng-gpts",
+      "name": "AI美女プロンプト生成GPTs",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-m2f5zEgjN-aimei-nu-huronhutosheng-cheng-gpts",
+      "author": "もらってきた",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-QJph7Mymk-mj-real-prompt-generator",
+      "name": "MJリアルプロンプトジェネレータ",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-QJph7Mymk-mj-real-prompt-generator",
+      "author": "もらってきた",
+      "tags": [
+        "ChatGPT",
+        "AI",
+        "NLP",
+        "",
+        ""
+      ],
+      "category": "仕事/自然言語処理",
+      "workspaces": [
+        "開発",
+        "研究",
+        "自動化"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-OAaPKrlV8-science-marketernonami",
+      "name": "Science marketerのナミ",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-OAaPKrlV8-science-marketernonami",
+      "author": "もらってきた",
+      "tags": [
+        "Marketing",
+        "Science",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/コミュニケーション",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-GPNRt22x0-risati-notezhi-zuo-wan-quan-gong-lue-gpts-seusu",
+      "name": "リサーチ⇒note制作完全攻略GPTs:ゼウス",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-GPNRt22x0-risati-notezhi-zuo-wan-quan-gong-lue-gpts-seusu",
+      "author": "職場",
+      "tags": [
+        "GPT",
+        "note making",
+        "research",
+        "",
+        ""
+      ],
+      "category": "仕事/ノート制作",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6U7AMCycO-suno-maestro-v2",
+      "name": "スノマエストロV2",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6U7AMCycO-suno-maestro-v2",
+      "author": "職場",
+      "tags": [
+        "AI",
+        "chatbot",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/AIアシスタント",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-qZGheffQ5-websaitomeka",
+      "name": "Webサイトメーカー",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-qZGheffQ5-websaitomeka",
+      "author": "もらってきた",
+      "tags": [
+        "ウェブサイト",
+        "メーカー",
+        "AI",
+        "",
+        ""
+      ],
+      "category": "仕事/ウェブデザイン",
+      "workspaces": [
+        "仕事",
+        "プロジェクト"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-V2RveT0xh-aimao-dong-hua-gpts",
+      "name": "AI猫動画GPTs",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-V2RveT0xh-aimao-dong-hua-gpts",
+      "author": "もらってきた",
+      "tags": [
+        "AI",
+        "GPT",
+        "動画",
+        "",
+        ""
+      ],
+      "category": "仕事/創作",
+      "workspaces": [
+        "創作",
+        "プログラミング"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-p8jGDQMZs-yutukuri-script",
+      "name": "「ゆっくり」スクリプト",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-p8jGDQMZs-yutukuri-script",
+      "author": "もらってきた",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-phY9Sjncn-siyotodong-hua-tai-ben-zuo-cheng-tukurun",
+      "name": "ショート動画台本作成つくるん",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-phY9Sjncn-siyotodong-hua-tai-ben-zuo-cheng-tukurun",
+      "author": "もらってきた",
+      "tags": [
+        "ショート動画",
+        "台本作成",
+        "クリエイティブ",
+        "",
+        ""
+      ],
+      "category": "仕事/クリエイティブ作成",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-IF7p7qx5L-manga-make-for-you-man-hua-zuo-cheng-kun",
+      "name": "Manga Make for You(漫画作成くん)",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-IF7p7qx5L-manga-make-for-you-man-hua-zuo-cheng-kun",
+      "author": "もらってきた",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-YoJamUHVm-fen-xi-masuta",
+      "name": "分析マスター",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-YoJamUHVm-fen-xi-masuta",
+      "author": "もらってきた",
+      "tags": [
+        "AI",
+        "機学習",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/データ分析",
+      "workspaces": [
+        "仕事",
+        "研究"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-uUEmQSCjG-herusonashe-ji",
+      "name": "ペルソナ設計",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-uUEmQSCjG-herusonashe-ji",
+      "author": "もらってきた",
+      "tags": [
+        "ペルソナ設計",
+        "人材",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/クリエイティブ",
+      "workspaces": [
+        "仕事",
+        "デザイン"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-0bTE7QEgu-riamushi-aikonsheng-cheng",
+      "name": "リアム式アイコン生成",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-0bTE7QEgu-riamushi-aikonsheng-cheng",
+      "author": "自分",
+      "tags": [
+        "アイコン生成",
+        "デザイン",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/アイコンデザイン",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-e34OFdw1d-riamushi-yusamu-de",
+      "name": "リアム式ユーザー目的",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-e34OFdw1d-riamushi-yusamu-de",
+      "author": "自分",
+      "tags": [
+        "英語",
+        "コミュニケーション",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/英語コミュニケーション",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-A7gQ3M8D9-riamushi-sutorizhan-i",
+      "name": "リアム式ストーリー占い",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-A7gQ3M8D9-riamushi-sutorizhan-i",
+      "author": "自分",
+      "tags": [
+        "ストーリー占い",
+        "リアム式",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/占い",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-eT6tlSCac",
+      "name": "リアム式タロットカード動画",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-eT6tlSCac",
+      "author": "自分",
+      "tags": [
+        "タロットカード",
+        "占い",
+        "占筮",
+        "",
+        ""
+      ],
+      "category": "占い/fortune_telling",
+      "workspaces": [
+        "趣味"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-RsdjS47i3-riamushi-yan-xiang-jian-ding",
+      "name": "リアム式顔相鑑定",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-RsdjS47i3-riamushi-yan-xiang-jian-ding",
+      "author": "自分",
+      "tags": [
+        "顔相鑑定",
+        "リアム式",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/人工知能",
+      "workspaces": [
+        "研究",
+        "開発"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/gpts/editor/g-tXg6ZH9qU",
+      "name": "リアム式使命鑑定",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/gpts/editor/g-tXg6ZH9qU",
+      "author": "自分",
+      "tags": [
+        "AI",
+        "Chatbot",
+        "Productivity",
+        "",
+        ""
+      ],
+      "category": "仕事/メール",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-9OsBeAG64-riamushi-xing-ge-qi-zhi-jian-ding",
+      "name": "リアム式性格、気質鑑定",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-9OsBeAG64-riamushi-xing-ge-qi-zhi-jian-ding",
+      "author": "自分",
+      "tags": [
+        "性格分析",
+        "気質鑑定",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/人生相談",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-b7SydUpcs-riamushi-xing-zuo-jian-ding",
+      "name": "リアム式星座鑑定",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-b7SydUpcs-riamushi-xing-zuo-jian-ding",
+      "author": "自分",
+      "tags": [
+        "占い",
+        "星座",
+        "",
+        "",
+        ""
+      ],
+      "category": "占い/星座鑑定",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-gw2wZNkrL-riamushi-hurohuiruzuo-cheng",
+      "name": "リアム式プロフィール作成",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-gw2wZNkrL-riamushi-hurohuiruzuo-cheng",
+      "author": "自分",
+      "tags": [
+        "プロフィール作成",
+        "リアム式",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/プロジェクト",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-jd6KoxdO1-riamushi-dan-sheng-ri-rankinku",
+      "name": "リアム式誕生日ランキング",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-jd6KoxdO1-riamushi-dan-sheng-ri-rankinku",
+      "author": "自分",
+      "tags": [
+        "リアム式",
+        "誕生日",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/ランキング",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-p3l00G2sL-riamushi-nao-mishu-kichu-si",
+      "name": "リアム式悩み書き出し",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-p3l00G2sL-riamushi-nao-mishu-kichu-si",
+      "author": "自分",
+      "tags": [
+        "問題解決",
+        "思考",
+        "創造",
+        "",
+        ""
+      ],
+      "category": "仕事/問題解決",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-OVeSZ3QcB-riamushi-wu-liao-xiang-tan-wu-liao-jian-ding",
+      "name": "リアム式無料相談、無料鑑定",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-OVeSZ3QcB-riamushi-wu-liao-xiang-tan-wu-liao-jian-ding",
+      "author": "自分",
+      "tags": [
+        "無料相談",
+        "無料鑑定",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/相談",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-IgQ7tnbGO-6jiao-yu-ying-xiang-li-nowu-qi",
+      "name": "6教育＋影響力の武器",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-IgQ7tnbGO-6jiao-yu-ying-xiang-li-nowu-qi",
+      "author": "もらってきた",
+      "tags": [
+        "AI",
+        "Chatbot",
+        "Education",
+        "",
+        ""
+      ],
+      "category": "仕事/教育",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-CHTbZoNVN-satorigou-wen-2",
+      "name": "さとり構文",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-CHTbZoNVN-satorigou-wen-2",
+      "author": "もらってきた",
+      "tags": [
+        "文書作成",
+        "執筆",
+        "文章",
+        "",
+        ""
+      ],
+      "category": "仕事/文書作成",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-UrQUPIl9X-jiu-ji-noserusuraiteinku-zi-dong-hua/c/66fd37d8-5ea4-8011-bd18-bb9e6c2b9c1e",
+      "name": "究極セールスレター",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-UrQUPIl9X-jiu-ji-noserusuraiteinku-zi-dong-hua/c/66fd37d8-5ea4-8011-bd18-bb9e6c2b9c1e",
+      "author": "もらってきた",
+      "tags": [
+        "セールス",
+        "メール",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/営業",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-Hz6DSoZSr-3sutetuhuotohosutomeika-copy",
+      "name": "①3ステップオートポストメイカー\n\n長文ポストの自動作成Gptsです",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-Hz6DSoZSr-3sutetuhuotohosutomeika-copy",
+      "author": "職場",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-7kLF93cOc-herusonameika",
+      "name": "②売れるターゲット&ペルソナ分析Gpts\n\nリサーチいらずでターゲットやペルソナの分析が出来るGptsです",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-7kLF93cOc-herusonameika",
+      "author": "職場",
+      "tags": [
+        "ターゲット分析",
+        "ペルソナ分析",
+        "マーケティング",
+        "",
+        ""
+      ],
+      "category": "仕事/マーケティング",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-CQCckJ9Pz-kontentumeika",
+      "name": "③1クリックオートコンテンツ作成Gpts\n\n有料コンテンツの自動作成Gptsです",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-CQCckJ9Pz-kontentumeika",
+      "author": "職場",
+      "tags": [
+        "自動生成",
+        "コンテンツ作成",
+        "有料",
+        "",
+        ""
+      ],
+      "category": "仕事/コンテンツ作成",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-903WL64mT-serusuretameika",
+      "name": "④売れるセールスレター作成Gpts\n\nセールスレターの自動作成Gptsです",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-903WL64mT-serusuretameika",
+      "author": "職場",
+      "tags": [
+        "セールスレター",
+        "自動生成",
+        "English",
+        "",
+        ""
+      ],
+      "category": "仕事/英語メール",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-RibibgQtJ-profilemeika/c/67032aa0-5530-8011-b554-cb71b6884595",
+      "name": "⑤儲かるXプロフィール作成Gpts\n\nプロフィール（160文字）を考えてくれるGptsです",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-RibibgQtJ-profilemeika/c/67032aa0-5530-8011-b554-cb71b6884595",
+      "author": "職場",
+      "tags": [
+        "GPT",
+        "プロフィール作成",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/プロフィール作成",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-5xu77gF01-r-ying-ye-sukurihutomaster",
+      "name": "R・営業スクリプトマスター",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-5xu77gF01-r-ying-ye-sukurihutomaster",
+      "author": "もらってきた",
+      "tags": [
+        "営業",
+        "スクリプト",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/営業",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-673abbdad2408191a79d3fa70d839b3a-xkontentuhisinesuzhan-lue-she-ji-ai",
+      "name": "Xコンテンツビジネス戦略設計AI",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-673abbdad2408191a79d3fa70d839b3a-xkontentuhisinesuzhan-lue-she-ji-ai",
+      "author": "もらってきた",
+      "tags": [
+        "AI",
+        "コンテンツビジネス",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/コンテンツマネジメント",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6749359c3ab8819185d43fd14646926f-r-kontentumastergai",
+      "name": "R.コンテンツmaster改",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6749359c3ab8819185d43fd14646926f-r-kontentumastergai",
+      "author": "もらってきた",
+      "tags": [
+        "R",
+        "コンテンツ作成",
+        "AI",
+        "",
+        ""
+      ],
+      "category": "仕事/コンテンツ作成",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-7isxkFYek-r-hua-xiang-sheng-cheng-huronhutomaker",
+      "name": "R.画像生成プロンプトmaker",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-7isxkFYek-r-hua-xiang-sheng-cheng-huronhutomaker",
+      "author": "もらってきた",
+      "tags": [
+        "クリエイティブ",
+        "画像生成",
+        "AI",
+        "プロンプト",
+        ""
+      ],
+      "category": "クリエイティブ/画像",
+      "workspaces": [
+        "仕事",
+        "趣味"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67416533ba1c81918ef2159bea1bbd27-kontentumasterdi-yi-kun",
+      "name": "コンテンツMaster・帝一くん",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67416533ba1c81918ef2159bea1bbd27-kontentumasterdi-yi-kun",
+      "author": "職場",
+      "tags": [
+        "コンテンツ生成",
+        "情報共有",
+        "AIアシスタント",
+        "",
+        ""
+      ],
+      "category": "仕事/コミュニケーション支援",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-673fff055af4819196c6de92dfa45fc9-seoji-shi-zhi-zuo-xun-lei-kun",
+      "name": "SEO記事制作・迅雷くん",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-673fff055af4819196c6de92dfa45fc9-seoji-shi-zhi-zuo-xun-lei-kun",
+      "author": "職場",
+      "tags": [
+        "SEO",
+        "記事制作",
+        "迅雷くん",
+        "",
+        ""
+      ],
+      "category": "仕事/コンテンツ作成",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6744912957c48191a8c07c20746862e0-0-1atohaisachun-lian-tiyan",
+      "name": "０→１アドバイザー・純連ちゃん",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6744912957c48191a8c07c20746862e0-0-1atohaisachun-lian-tiyan",
+      "author": "職場",
+      "tags": [
+        "AI",
+        "人工知能",
+        "自己啓発",
+        "",
+        ""
+      ],
+      "category": "仕事/自己啓発",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6738084d9b688191aa18252bcc3c7b6f-ainowen-zhang-woren-jian-rasikusuruzui-qiang-gpts",
+      "name": "AIの文章を人間らしくする最強GPTs",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6738084d9b688191aa18252bcc3c7b6f-ainowen-zhang-woren-jian-rasikusuruzui-qiang-gpts",
+      "author": "もらってきた",
+      "tags": [
+        "AI",
+        "GPT",
+        "文章作成",
+        "",
+        ""
+      ],
+      "category": "仕事/英文作成",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-PrjUSIB5M-wen-zhang-riraitomearixian-sheng",
+      "name": "文章リライトめあり先生",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-PrjUSIB5M-wen-zhang-riraitomearixian-sheng",
+      "author": "もらってきた",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-3ZG87Gxn7-retatian-xue-mearixian-sheng",
+      "name": "レター添削めあり先生",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-3ZG87Gxn7-retatian-xue-mearixian-sheng",
+      "author": "職場",
+      "tags": [
+        "レター添削",
+        "添削",
+        "メール",
+        "",
+        ""
+      ],
+      "category": "仕事/文書作成",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-Q2ZWheplL-hosutotian-xue-mearitiyan",
+      "name": "ポスト添削めありちゃん",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-Q2ZWheplL-hosutotian-xue-mearitiyan",
+      "author": "職場",
+      "tags": [
+        "ポスト添削めありちゃん",
+        "仕事",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/English writing assistant",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-GNJs3U46w-snshurohutian-xue-mearitiyan",
+      "name": "SNSプロフ添削めありちゃん",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-GNJs3U46w-snshurohutian-xue-mearitiyan",
+      "author": "職場",
+      "tags": [
+        "SNS",
+        "プロフ添削",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/コミュニケーションツール",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-r4QtJxtP0-lptian-xue-mearixian-sheng",
+      "name": "LP添削めあり先生",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-r4QtJxtP0-lptian-xue-mearixian-sheng",
+      "author": "職場",
+      "tags": [
+        "LP添削",
+        "メール作成",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/日本語ライティング",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6YRyfEzFi-kontentutian-xue-mearitiyan",
+      "name": "コンテンツ添削めありちゃん",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6YRyfEzFi-kontentutian-xue-mearitiyan",
+      "author": "職場",
+      "tags": [
+        "AI",
+        "コンテンツ創作",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/コンテンツ作成",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-YL7NM2d5H-dong-hua-tai-ben-tian-xue-mearixian-sheng",
+      "name": "動画台本添削めあり先生",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-YL7NM2d5H-dong-hua-tai-ben-tian-xue-mearixian-sheng",
+      "author": "職場",
+      "tags": [
+        "AI",
+        "機械学習",
+        "教育",
+        "",
+        ""
+      ],
+      "category": "仕事/教育",
+      "workspaces": [
+        "学校",
+        "職場"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-M7m65JKLX-sutoritian-xue-mearitiyan",
+      "name": "ストーリー添削めありちゃん",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-M7m65JKLX-sutoritian-xue-mearitiyan",
+      "author": "職場",
+      "tags": [
+        "ストーリーテリング",
+        "添削",
+        "仕事",
+        "",
+        ""
+      ],
+      "category": "仕事/コミュニケーション",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-KPWYTz1U8-konsehutotian-xue-mearixian-sheng",
+      "name": "コンセプト添削めあり先生",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-KPWYTz1U8-konsehutotian-xue-mearixian-sheng",
+      "author": "職場",
+      "tags": [
+        "AI",
+        "機械学習",
+        "教育",
+        "",
+        ""
+      ],
+      "category": "仕事/教育",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-z53zhsvoI-seminagou-cheng-sahotogpt",
+      "name": "セミナー構成サポートGPT",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-z53zhsvoI-seminagou-cheng-sahotogpt",
+      "author": "職場",
+      "tags": [
+        "セミナーグループ",
+        "GPT",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/セミナー",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-673c3c84fd988191bebd7cbaf18f1ad4-tu-jie-yong-wen-zhang-yao-yue-gpts",
+      "name": "図解用：文章要約GPTs",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-673c3c84fd988191bebd7cbaf18f1ad4-tu-jie-yong-wen-zhang-yao-yue-gpts",
+      "author": "職場",
+      "tags": [
+        "GPT",
+        "文章要約",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/文書作成",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-DiU079Avi-huronhutomasuta",
+      "name": "プロンプトマスター",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-DiU079Avi-huronhutomasuta",
+      "author": "職場",
+      "tags": [
+        "プロンプト",
+        "自動化",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/コミュニケーションツール",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-gTOi6qubO-kontentumeikugpts",
+      "name": "コンテンツメイクGPTs",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-gTOi6qubO-kontentumeikugpts",
+      "author": "職場",
+      "tags": [
+        "コンテンツメイク",
+        "GPT",
+        "AI",
+        "",
+        ""
+      ],
+      "category": "仕事/コンテンツ創作",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-676394483b2c8191802c5f602534655e-tihikiyarakuesuto",
+      "name": "ちびキャラクエスト",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-676394483b2c8191802c5f602534655e-tihikiyarakuesuto",
+      "author": "もらってきた",
+      "tags": [
+        "AI",
+        "テキスト生成",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/創作",
+      "workspaces": [
+        "作文",
+        "小説",
+        "脚本"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-aY4HqF2IL-kokonaramaisuta",
+      "name": "ココナラマイスター",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-aY4HqF2IL-kokonaramaisuta",
+      "author": "職場",
+      "tags": [
+        "コミュニケーション",
+        "AI",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/コミュニケーションツール",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6739e78a63d8819181a81aabd60043d5-xin-huronhutotukurukun",
+      "name": "【新】プロンプトつくるくん",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6739e78a63d8819181a81aabd60043d5-xin-huronhutotukurukun",
+      "author": "もらってきた",
+      "tags": [
+        "プロンプト",
+        "テキスト生成",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/コミュニケーション",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-676f593bace08191835b8a2ed9b4945b-ataahuiyong-li-gou-nu-zi-hosutosheng-cheng-turu",
+      "name": "アダアフィ用裏垢女子ポスト生成ツール",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-676f593bace08191835b8a2ed9b4945b-ataahuiyong-li-gou-nu-zi-hosutosheng-cheng-turu",
+      "author": "職場",
+      "tags": [
+        "アダアフィ",
+        "ポスト生成",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/文書作成",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6784ba3d26808191be478e921639e1bd-aishi-xing-zhen-duan-kun",
+      "name": "AI適性診断くん",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6784ba3d26808191be478e921639e1bd-aishi-xing-zhen-duan-kun",
+      "author": "もらってきた",
+      "tags": [
+        "AI",
+        "診断",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/人工知能",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6759a5f5b5d881918b63964517c7c664-anataniji-ritian-uthreadshatona-haru",
+      "name": "あなたに寄り添うThreadsパートナー@Haru",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6759a5f5b5d881918b63964517c7c664-anataniji-ritian-uthreadshatona-haru",
+      "author": "職場",
+      "tags": [
+        "コミュニケーション",
+        "スレッド",
+        "パートナー",
+        "",
+        ""
+      ],
+      "category": "仕事/コミュニケーションツール",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-JegQ8u1La-naretusihusuta",
+      "name": "ナレッジブースター",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-JegQ8u1La-naretusihusuta",
+      "author": "職場",
+      "tags": [
+        "ナレッジブースター",
+        "AI",
+        "Chatbot",
+        "",
+        ""
+      ],
+      "category": "仕事/AI",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-aUM3KeSaj-aixzi-ji-fen-xi",
+      "name": "AI×自己分析",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-aUM3KeSaj-aixzi-ji-fen-xi",
+      "author": "職場",
+      "tags": [
+        "AI",
+        "自己分析",
+        "職場",
+        "",
+        ""
+      ],
+      "category": "仕事/自己分析",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-vK79EHUUv-herusonashe-ji-gpts",
+      "name": "ペルソナ設計GPTs",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-vK79EHUUv-herusonashe-ji-gpts",
+      "author": "職場",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-OLwK3v345-mjaikonzuo-cheng-huronhuto",
+      "name": "MJアイコン作成プロンプト",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-OLwK3v345-mjaikonzuo-cheng-huronhuto",
+      "author": "職場",
+      "tags": [
+        "MJ",
+        "アイコン作成",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/デザイン",
+      "workspaces": [
+        "仕事",
+        "創作"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-B46xGjCqi-jiao-yu-tuitogpts",
+      "name": "教育ツイートGPTs",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-B46xGjCqi-jiao-yu-tuitogpts",
+      "author": "職場",
+      "tags": [
+        "教育ツール",
+        "AI",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/教育",
+      "workspaces": [
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-kyMdfHQQi-shi-ji-kai-shi-tuito",
+      "name": "実績開示ツイート",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-kyMdfHQQi-shi-ji-kai-shi-tuito",
+      "author": "職場",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-xQKomqf6X-yuan-ituito",
+      "name": "願いツイート",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-xQKomqf6X-yuan-ituito",
+      "author": "職場",
+      "tags": [
+        "願い",
+        "ツイート",
+        "仕事",
+        "",
+        ""
+      ],
+      "category": "仕事/コミュニケーション",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-mLGTmnjI7-kao-efang-tuito",
+      "name": "考え方ツイート",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-mLGTmnjI7-kao-efang-tuito",
+      "author": "職場",
+      "tags": [
+        "Twitter",
+        "Thought Leadership",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/コミュニケーション",
+      "workspaces": [
+        "仕事",
+        "マーケティング"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-EyLeZivDk-jia-zhi-ti-gong-tuito",
+      "name": "価値提供ツイート",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-EyLeZivDk-jia-zhi-ti-gong-tuito",
+      "author": "職場",
+      "tags": [
+        "Twitter",
+        "価値提供",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/コミュニケーション",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-3yT58Twb9-ji-neng-de-jia-zhi-tuito",
+      "name": "機能的価値ツイート",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-3yT58Twb9-ji-neng-de-jia-zhi-tuito",
+      "author": "職場",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-zrCqxZLKz-qing-xu-de-jia-zhi-tuito",
+      "name": "情緒的価値ツイート",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-zrCqxZLKz-qing-xu-de-jia-zhi-tuito",
+      "author": "職場",
+      "tags": [
+        "情緒的価値",
+        "ツイート",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/コミュニケーション",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-F2GubImc0-chang-wen-tuitogpts",
+      "name": "長文ツイートGPTs",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-F2GubImc0-chang-wen-tuitogpts",
+      "author": "職場",
+      "tags": [
+        "Twitter",
+        "AI",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/コミュニケーション",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-u83Fl7Bpq-sutoriterinkugpts",
+      "name": "ストーリテリングGPTs",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-u83Fl7Bpq-sutoriterinkugpts",
+      "author": "職場",
+      "tags": [
+        "ストーリーテリング",
+        "GPT",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/コミュニケーション",
+      "workspaces": [
+        "作業",
+        "編集"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-1bMC5WQuY-bu-an-wofu-shi-surugpts",
+      "name": "不安を払拭するGPTs",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-1bMC5WQuY-bu-an-wofu-shi-surugpts",
+      "author": "職場",
+      "tags": [
+        "GPT",
+        "不安",
+        "ストレス",
+        "",
+        ""
+      ],
+      "category": "仕事/ストレスリダクション",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-2ynfgOwn6-nanohurotukufeng-nano",
+      "name": "ナノブロック風なの～",
+      "description": "プライベート",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-2ynfgOwn6-nanohurotukufeng-nano",
+      "author": "もらってきた",
+      "tags": [
+        "ナノフィクション",
+        "創作ツール",
+        "",
+        "",
+        ""
+      ],
+      "category": "創作/個人用",
+      "workspaces": [
+        "趣味",
+        "プライベート"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-kWlKBdsNF-bian-mikurumizuo-rukuru",
+      "name": "編みぐるみ作るグル～",
+      "description": "プライベート",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-kWlKBdsNF-bian-mikurumizuo-rukuru",
+      "author": "もらってきた",
+      "tags": [
+        "編みぐるみ",
+        "アマチュア",
+        "",
+        "",
+        ""
+      ],
+      "category": "創作/編みぐるみ",
+      "workspaces": [
+        "趣味"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-679ede7e0de881918a2d25b16bcc72da-gao-pin-zhi-tihikiyarameka",
+      "name": "【高品質‼️】ちびキャラメーカー",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-679ede7e0de881918a2d25b16bcc72da-gao-pin-zhi-tihikiyarameka",
+      "author": "職場",
+      "tags": [
+        "高品質",
+        "キャラクター作成",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/クリエイティブ",
+      "workspaces": [
+        "仕事",
+        "趣味"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67898d0b58fc819186993cf746f85bd9-ren-jian-wei-aruzi-ran-nahosutosheng-cheng-gpts",
+      "name": "人間味ある自然なポスト生成GPTs",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67898d0b58fc819186993cf746f85bd9-ren-jian-wei-aruzi-ran-nahosutosheng-cheng-gpts",
+      "author": "もらってきた",
+      "tags": [
+        "GPT",
+        "ポスト生成",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/コピーライティング",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67aab00dc6ec81919f11b2940cda6250-dui-hua-xing-lian-ai-shang-cai-sheng-cheng-ai",
+      "name": "対話型恋愛商材生成AI",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67aab00dc6ec81919f11b2940cda6250-dui-hua-xing-lian-ai-shang-cai-sheng-cheng-ai",
+      "author": "もらってきた",
+      "tags": [
+        "AI",
+        "恋愛",
+        "コンテンツ",
+        "",
+        ""
+      ],
+      "category": "仕事/マーケティング",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67af4c1819d08191a8d4761cf2a71960-1lian-ai-xi-kontentuserusuretameikaai",
+      "name": "①恋愛系コンテンツセールスレターメイカーAI",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67af4c1819d08191a8d4761cf2a71960-1lian-ai-xi-kontentuserusuretameikaai",
+      "author": "もらってきた",
+      "tags": [
+        "恋愛系",
+        "AI",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/コンテンツマーケティング",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67af4dcc0ca48191889e8dc84ea3ca30-2lian-ai-xi-kontentuserusuretameikaai",
+      "name": "②恋愛系コンテンツセールスレターメイカーAI",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67af4dcc0ca48191889e8dc84ea3ca30-2lian-ai-xi-kontentuserusuretameikaai",
+      "author": "もらってきた",
+      "tags": [
+        "AI",
+        "コンテンツ創作",
+        "セールス",
+        "",
+        ""
+      ],
+      "category": "仕事/コンテンツ創作",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67aca1d36e188191a1ebb2c426e290f1-omakaselpraitakun",
+      "name": "おまかせLPライターくん",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67aca1d36e188191a1ebb2c426e290f1-omakaselpraitakun",
+      "author": "もらってきた",
+      "tags": [
+        "おまかせ",
+        "LPライター",
+        "自動生成",
+        "",
+        ""
+      ],
+      "category": "仕事/コピーライティング",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67bd11b1fbc08191a82cafc470d13d67-sumoruhisinesuhiruta",
+      "name": "スモールビジネスビルダー",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67bd11b1fbc08191a82cafc470d13d67-sumoruhisinesuhiruta",
+      "author": "もらってきた",
+      "tags": [
+        "起業",
+        "ビジネス",
+        "スモールビジネス",
+        "",
+        ""
+      ],
+      "category": "仕事/ 起業/ビジネス",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67ac416e4f308191a2720da1dc97ede1-mai-reterushu-ji-nofen-xi-kun",
+      "name": "売れてる書籍の分析くん",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67ac416e4f308191a2720da1dc97ede1-mai-reterushu-ji-nofen-xi-kun",
+      "author": "職場",
+      "tags": [
+        "売れてる",
+        "書籍",
+        "分析",
+        "",
+        ""
+      ],
+      "category": "仕事/メタアナリティクス",
+      "workspaces": [
+        "学習",
+        "研究"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6759a5f5b5d881918b63964517c7c664-anataniji-ritian-uthreadshatona-haru",
+      "name": "あなたに寄り添うThreadsパートナー@Haru",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6759a5f5b5d881918b63964517c7c664-anataniji-ritian-uthreadshatona-haru",
+      "author": "職場",
+      "tags": [
+        "Threads",
+        "パートナー",
+        "Haru",
+        "",
+        ""
+      ],
+      "category": "仕事/コミュニケーションツール",
+      "workspaces": [
+        "仕事",
+        "コミュニケーション"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67e64f3b54648191851c9012ac50de2a-mo-neng-arisu-hua-xiang-sheng-cheng-huronhutozhi-ren",
+      "name": "万能アリス｜画像生成プロンプト職人",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67e64f3b54648191851c9012ac50de2a-mo-neng-arisu-hua-xiang-sheng-cheng-huronhutozhi-ren",
+      "author": "もらってきた",
+      "tags": [
+        "クリエイティブ",
+        "画像生成",
+        "プロンプト",
+        "",
+        ""
+      ],
+      "category": "クリエイティブ/画像",
+      "workspaces": [
+        "仕事",
+        "趣味",
+        "創作",
+        "デザイン"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67c2a6eabbc08191964ce04e0779b044-zhan-lue-hiramitutogou-zhu",
+      "name": "戦略ピラミッド構築",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67c2a6eabbc08191964ce04e0779b044-zhan-lue-hiramitutogou-zhu",
+      "author": "もらってきた",
+      "tags": [
+        "戦略",
+        "ピラミッド",
+        "構築",
+        "",
+        ""
+      ],
+      "category": "仕事/マネジメント",
+      "workspaces": [
+        "仕事",
+        "マネジメント"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6801e4829fc88191a9b319b77d977af5-suhipro",
+      "name": "スピPro",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6801e4829fc88191a9b319b77d977af5-suhipro",
+      "author": "もらってきた",
+      "tags": [
+        "スピPro",
+        "仕事",
+        "プロジェクト",
+        "",
+        ""
+      ],
+      "category": "仕事/プロジェクト管理",
+      "workspaces": [
+        "仕事",
+        "プロジェクト"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-673abbdad2408191a79d3fa70d839b3a-xkontentuhisinesuzhan-lue-she-ji-ai",
+      "name": "Xコンテンツビジネス戦略設計AI",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-673abbdad2408191a79d3fa70d839b3a-xkontentuhisinesuzhan-lue-she-ji-ai",
+      "author": "もらってきた",
+      "tags": [
+        "AI",
+        "戦略設計",
+        "コンテンツ",
+        "",
+        ""
+      ],
+      "category": "仕事/ビジネス",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6820493e72d48191887f793fa944b985-huanhua-tiyan",
+      "name": "ファン化ちゃん",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6820493e72d48191887f793fa944b985-huanhua-tiyan",
+      "author": "もらってきた",
+      "tags": [
+        "ファン化ちゃん",
+        "チャットボット",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/コミュニケーションツール",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67aefa9879b88191840d3050e088a197-xmei-nu-hasuhuronhutozuo-cheng-bot",
+      "name": "X美女バズプロンプト作成Bot",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67aefa9879b88191840d3050e088a197-xmei-nu-hasuhuronhutozuo-cheng-bot",
+      "author": "職場",
+      "tags": [
+        "Bot",
+        "chatbot",
+        "自動生成",
+        "",
+        ""
+      ],
+      "category": "仕事/プロンプト作成",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-68349ebe7b388191af71374798680fb7-wakuwakuhua-xiang-meka",
+      "name": "ワクワク画像メーカー",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68349ebe7b388191af71374798680fb7-wakuwakuhua-xiang-meka",
+      "author": "もらってきた",
+      "tags": [
+        "画像メーカー",
+        "ワクワク",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/クリエイティブデザイン",
+      "workspaces": [
+        "仕事",
+        "趣味"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67dde025d6088191a6f4fbcf0e93f1cd-xun-rechu-meqi-hua-bu",
+      "name": "馴れ初め企画部",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67dde025d6088191a6f4fbcf0e93f1cd-xun-rechu-meqi-hua-bu",
+      "author": "もらってきた",
+      "tags": [
+        "企画",
+        "仕事",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/企画",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67e8a2fcd19c819196d9bff6ceaac6d6-xun-rechu-meraita",
+      "name": "馴れ初めライター",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67e8a2fcd19c819196d9bff6ceaac6d6-xun-rechu-meraita",
+      "author": "もらってきた",
+      "tags": [
+        "AI Writing Assistant",
+        "Content Generation",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/文書作成",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-683009b53dd48191b7291f7aa19fe92f-shi-yang-shu-rakurakutukurukun",
+      "name": "仕様書ラクラクつくるくん",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-683009b53dd48191b7291f7aa19fe92f-shi-yang-shu-rakurakutukurukun",
+      "author": "もらってきた",
+      "tags": [
+        "仕様書",
+        "ラクラク",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/ドキュメント作成",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-68227f21e9b081919a2493722502406f-dong-wu-taihuzhen-duan",
+      "name": "動物タイプ診断",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68227f21e9b081919a2493722502406f-dong-wu-taihuzhen-duan",
+      "author": "もらってきた",
+      "tags": [
+        "動物",
+        "診断",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/動物診断",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6833ce93480c8191b894c891e1dae9c3-tesitaruheinteinku-huronhutozuo-cheng",
+      "name": "デジタルペインティング_プロンプト作成",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6833ce93480c8191b894c891e1dae9c3-tesitaruheinteinku-huronhutozuo-cheng",
+      "author": "職場",
+      "tags": [
+        "デジタルペインティング",
+        "プロンプト作成",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/クリエイティブデザイン",
+      "workspaces": [
+        "仕事",
+        "創造"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6839320f80588191923f9cd5c377f097-riaruhua-xiang-huronhutosheng-cheng-gpt",
+      "name": "リアル画像プロンプト生成GPT",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6839320f80588191923f9cd5c377f097-riaruhua-xiang-huronhutosheng-cheng-gpt",
+      "author": "もらってきた",
+      "tags": [
+        "クリエイティブ",
+        "画像生成",
+        "CGI",
+        "GPT",
+        ""
+      ],
+      "category": "クリエイティブ/画像",
+      "workspaces": [
+        "仕事",
+        "趣味",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67efd041d3fc819182a5135a595884f9-ratukoshi-notewu-liao-bu-fen-zuo-cheng",
+      "name": "らっこ式・note無料部分作成",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67efd041d3fc819182a5135a595884f9-ratukoshi-notewu-liao-bu-fen-zuo-cheng",
+      "author": "もらってきた",
+      "tags": [
+        "Note-taking",
+        "Free writing",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/ノート作成",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-684145b1d08c8191b66566fce008bb0d-you-liao-notezuo-cheng-kun",
+      "name": "有料note作成くん",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-684145b1d08c8191b66566fce008bb0d-you-liao-notezuo-cheng-kun",
+      "author": "もらってきた",
+      "tags": [
+        "note",
+        "organization",
+        "productivity",
+        "",
+        ""
+      ],
+      "category": "仕事/ノート作成",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-681b27baef94819189fbe2f652007caf-notelian-ai-xi-te-hua-taitoruworu-li-sitekutasai",
+      "name": "note恋愛系特化（タイトルを入力してください）",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-681b27baef94819189fbe2f652007caf-notelian-ai-xi-te-hua-taitoruworu-li-sitekutasai",
+      "author": "もらってきた",
+      "tags": [
+        "AI",
+        "チャットボット",
+        "恋愛",
+        "",
+        ""
+      ],
+      "category": "仕事/コミュニケーション",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6842a52ab1e08191a0a140e268ae9c52-merumakazuo-cheng-huro",
+      "name": "メルマガ作成プロ",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6842a52ab1e08191a0a140e268ae9c52-merumakazuo-cheng-huro",
+      "author": "もらってきた",
+      "tags": [
+        "メルマガ",
+        "プロ",
+        "作成",
+        "",
+        ""
+      ],
+      "category": "仕事/コンテンツ作成",
+      "workspaces": [
+        "仕事",
+        "コンテンツ作成"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-68237160ecd48191b8507f06c934b338-rena",
+      "name": "RENA",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68237160ecd48191b8507f06c934b338-rena",
+      "author": "職場",
+      "tags": [
+        "AI",
+        "Chatbot",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/人工知能",
+      "workspaces": [
+        "仕事",
+        "研究"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6811a062681c8191979b2c613ad96d1c-tian-xue-tai-lang",
+      "name": "添削太郎",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6811a062681c8191979b2c613ad96d1c-tian-xue-tai-lang",
+      "author": "職場",
+      "tags": [
+        "翻訳",
+        "添削",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/言語翻訳",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-68512dc95f9c81919263bcdb0bacaebd-zi-dong-seoraiteinkuturu-ban",
+      "name": "自動SEOライティングツール∞版",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68512dc95f9c81919263bcdb0bacaebd-zi-dong-seoraiteinkuturu-ban",
+      "author": "もらってきた",
+      "tags": [
+        "自動化",
+        "SEO",
+        "ライティング",
+        "",
+        ""
+      ],
+      "category": "仕事/コンテンツクリエイション",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6853ad269a0c8191b10db6098c5ef322-seoxnotezi-dong-fan-mai-gpt?model=gpt-4o",
+      "name": "SEO×note自動販売GPT",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6853ad269a0c8191b10db6098c5ef322-seoxnotezi-dong-fan-mai-gpt?model=gpt-4o",
+      "author": "もらってきた",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6819c0b5d5f881919044d90f2fa952b8-kindlehuroteyusuzhuan-yong-notezhi-zuo-ai",
+      "name": "【Kindleプロデュース専用】note制作AI",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6819c0b5d5f881919044d90f2fa952b8-kindlehuroteyusuzhuan-yong-notezhi-zuo-ai",
+      "author": "職場",
+      "tags": [
+        "AI",
+        "note",
+        "Kindle",
+        "",
+        ""
+      ],
+      "category": "仕事/文書作成",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-68176af291d081919e451eddf93a0760-kindlehuroteyusuyong-linedeng-lu-huresentoan-zhi-zuo-ai",
+      "name": "【Kindleプロデュース用】LINE登録プレゼント案制作AI",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68176af291d081919e451eddf93a0760-kindlehuroteyusuyong-linedeng-lu-huresentoan-zhi-zuo-ai",
+      "author": "職場",
+      "tags": [
+        "Kindle",
+        "LINE",
+        "プレゼント",
+        "AI",
+        ""
+      ],
+      "category": "仕事/Marketing",
+      "workspaces": [
+        "仕事",
+        "マーケティング"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6819c913e2c881919714feaad36da5cf-kindlehuroteyusuzhuan-yong-serusulinezhi-zuo-ai?model=gpt-4o",
+      "name": "【Kindleプロデュース専用】セールスLINE制作AI",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6819c913e2c881919714feaad36da5cf-kindlehuroteyusuzhuan-yong-serusulinezhi-zuo-ai?model=gpt-4o",
+      "author": "職場",
+      "tags": [
+        "LINE",
+        "AI",
+        "セールス",
+        "",
+        ""
+      ],
+      "category": "仕事/セールス",
+      "workspaces": [
+        "仕事",
+        "マーケティング"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6817630c0d608191b2b8272e97083062-kindlehuroteyusuzhuan-yong-wu-zi-tuo-zi-tietukuai",
+      "name": "【Kindleプロデュース専用】誤字脱字チェックAI",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6817630c0d608191b2b8272e97083062-kindlehuroteyusuzhuan-yong-wu-zi-tuo-zi-tietukuai",
+      "author": "職場",
+      "tags": [
+        "Kindle",
+        "AI",
+        "誤字脱字",
+        "",
+        ""
+      ],
+      "category": "仕事/文書作成",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-681301cba11881918ffc90d365b11bf5-kindlehuroteyusuzhuan-yong-minishu-ji-zhi-zuo-ai",
+      "name": "【Kindleプロデュース専用】ミニ書籍制作AI",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-681301cba11881918ffc90d365b11bf5-kindlehuroteyusuzhuan-yong-minishu-ji-zhi-zuo-ai",
+      "author": "職場",
+      "tags": [
+        "Kindle",
+        "書籍制作",
+        "AI",
+        "",
+        ""
+      ],
+      "category": "仕事/コンテンツクリエイション",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6812da0670948191a0322227de2b2350-kindlehuroteyusu-sirisuhua-aiteiati-an-ai",
+      "name": "【Kindleプロデュース】シリーズ化アイディア提案AI",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6812da0670948191a0322227de2b2350-kindlehuroteyusu-sirisuhua-aiteiati-an-ai",
+      "author": "職場",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6792bdb9f5fc8191923fef923ce563b5-kindlezhi-zuo-temajue-mesahoto",
+      "name": "【kindle制作】テーマ決めサポート",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6792bdb9f5fc8191923fef923ce563b5-kindlezhi-zuo-temajue-mesahoto",
+      "author": "職場",
+      "tags": [
+        "kindle",
+        "テーマ決め",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/コミュニケーションツール",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-67ac4e40015c81919ed75f0c05871c70-kindleshang-pin-shao-jie-wen-zhi-zuo-ai",
+      "name": "kindle商品紹介文制作AI",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-67ac4e40015c81919ed75f0c05871c70-kindleshang-pin-shao-jie-wen-zhi-zuo-ai",
+      "author": "職場",
+      "tags": [
+        "AI",
+        "生成",
+        "商品紹介",
+        "",
+        ""
+      ],
+      "category": "仕事/コピーライティング",
+      "workspaces": [
+        "作業",
+        "編集"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-680082d590f481919003b7291af6cbc4-zhu-zhe-hesizhi-zuo-ai",
+      "name": "著者ページ制作AI",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-680082d590f481919003b7291af6cbc4-zhu-zhe-hesizhi-zuo-ai",
+      "author": "職場",
+      "tags": [
+        "AI",
+        "著者",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/創作",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-68619972a7c88191810cf64e44d22179-you-liao-noteliang-chan-gpt-wu-liao-pei-bu-yong?model=gpt-4o",
+      "name": "有料note量産GPT (無料配布用)",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68619972a7c88191810cf64e44d22179-you-liao-noteliang-chan-gpt-wu-liao-pei-bu-yong?model=gpt-4o",
+      "author": "もらってきた",
+      "tags": [
+        "GPT",
+        "有料",
+        "note",
+        "",
+        ""
+      ],
+      "category": "仕事/AIツール",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-68843eaa0de08191a80f03556faf89e6-bai-hei-minimaruirasutotukurukunv2",
+      "name": "白黒ミニマルイラストつくるくんv2",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68843eaa0de08191a80f03556faf89e6-bai-hei-minimaruirasutotukurukunv2",
+      "author": "もらってきた",
+      "tags": [
+        "ミニマル",
+        "イラスト",
+        "設計",
+        "",
+        ""
+      ],
+      "category": "仕事/デザイン",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-673f1a7c38bc819183fdabcea99d2c6d-gaskoteinku",
+      "name": "GASコーディング",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-673f1a7c38bc819183fdabcea99d2c6d-gaskoteinku",
+      "author": "職場",
+      "tags": [
+        "GAS",
+        "コーディング",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/プログラミング",
+      "workspaces": [
+        "仕事",
+        "開発"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6842a52ab1e08191a0a140e268ae9c52-merumakazuo-cheng-huro/c/69038bee-3614-8323-85cd-f1eefe0bd2db",
+      "name": "メルマガ作成プロ",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6842a52ab1e08191a0a140e268ae9c52-merumakazuo-cheng-huro/c/69038bee-3614-8323-85cd-f1eefe0bd2db",
+      "author": "もらってきた",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-R8vAU3SBQ-ai-x-ji-shi-zuo-cheng",
+      "name": "AI × 記事作成",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-R8vAU3SBQ-ai-x-ji-shi-zuo-cheng",
+      "author": "もらってきた",
+      "tags": [
+        "AI",
+        "文章作成",
+        "クリエイティブ",
+        "",
+        ""
+      ],
+      "category": "仕事/記事作成",
+      "workspaces": [
+        "仕事",
+        "学習"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-6901047854708191827355a751d6232f-zhuan-sheng-rpgshi-wen-zhang-taihuzhen-duan-gpt",
+      "name": "転生RPG式：文章タイプ診断GPT",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-6901047854708191827355a751d6232f-zhuan-sheng-rpgshi-wen-zhang-taihuzhen-duan-gpt",
+      "author": "もらってきた",
+      "tags": [
+        "GPT",
+        "文章タイプ診断",
+        "RPG",
+        "",
+        ""
+      ],
+      "category": "仕事/創作",
+      "workspaces": [
+        "仕事",
+        "創作"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-68b57aaddf348191a57360cd5f528a23-oruinwanxing-wan-quan-zi-dong-hua-sisutemu-seusukun",
+      "name": "オールインワン型完全自動化システム\"ゼウスくん\"",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68b57aaddf348191a57360cd5f528a23-oruinwanxing-wan-quan-zi-dong-hua-sisutemu-seusukun",
+      "author": "職場",
+      "tags": [
+        "AI",
+        "自動化",
+        "仕事",
+        "",
+        ""
+      ],
+      "category": "仕事/自動化",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-68c43e5f05508191bdafd4b7def4ae41-doragonia",
+      "name": "doragonia",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68c43e5f05508191bdafd4b7def4ae41-doragonia",
+      "author": "職場",
+      "tags": [
+        "AI",
+        "Chatbot",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/英文資料作成",
+      "workspaces": [
+        "仕事"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-68df2f9094dc8191a3785489d5815f68-dong-hua-sheng-cheng-huronhutosienereta-movie-prompt-generater",
+      "name": "動画生成プロンプトジェネレーター / Movie Prompt Generater",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-68df2f9094dc8191a3785489d5815f68-dong-hua-sheng-cheng-huronhutosienereta-movie-prompt-generater",
+      "author": "もらってきた",
+      "tags": [],
+      "category": "",
+      "workspaces": [],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    },
+    {
+      "id": "https://chatgpt.com/g/g-691276eab2708191a6a2a9927c885521-ji-hao-fu-kihuronhutozuo-cheng",
+      "name": "記号付きプロンプト作成",
+      "description": "仕事",
+      "instructions": "",
+      "url": "https://chatgpt.com/g/g-691276eab2708191a6a2a9927c885521-ji-hao-fu-kihuronhutozuo-cheng",
+      "author": "もらってきた",
+      "tags": [
+        "AI",
+        "プロンプト作成",
+        "",
+        "",
+        ""
+      ],
+      "category": "仕事/デジタルコミュニケーション",
+      "workspaces": [
+        "仕事",
+        "コミュニケーション"
+      ],
+      "favorite": false,
+      "pinned": false,
+      "usage": {
+        "lastUsedAt": null,
+        "count": 0
+      },
+      "extra": {}
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GPTsサイドパネル</title>
+    <link rel="stylesheet" href="sidepanel.css" />
+  </head>
+  <body>
+    <header class="sp-header">
+      <div class="sp-title">GPTsツール</div>
+      <div id="sp-status" class="sp-status">準備中...</div>
+    </header>
+
+    <main class="sp-main">
+      <section id="view-main">
+        <div class="sp-row">
+          <input id="sp-search" type="search" placeholder="検索 (タイトル/説明/指示文)" />
+        </div>
+        <div class="sp-row sp-inline">
+          <label><input id="sp-star-only" type="checkbox" /> お気に入りのみ</label>
+          <label><input id="sp-pin-only" type="checkbox" /> ピンのみ</label>
+          <select id="sp-table-filter"></select>
+          <button id="sp-open-settings" class="ghost">設定/取り込みへ</button>
+        </div>
+        <div id="sp-list" class="sp-list">読み込み中...</div>
+      </section>
+
+      <section id="view-settings" class="hidden">
+        <div class="sp-row sp-inline">
+          <button id="sp-back" class="ghost">← 戻る</button>
+          <span class="sp-section-title">取り込み・設定</span>
+        </div>
+        <div class="sp-row">
+          <button id="sp-scrape">現在のタブを取り込み</button>
+          <button id="sp-scrape-sidebar">サイドバー全件</button>
+          <button id="sp-scrape-page">このページ全件</button>
+          <button id="sp-open-options">管理画面を開く</button>
+        </div>
+        <div class="sp-row">
+          <div class="sp-section-title">テーブル管理（ピン/お気に入り切替用）</div>
+          <div class="sp-inline">
+            <input id="sp-table-input" type="text" placeholder="テーブル名を追加" />
+            <button id="sp-add-table">追加</button>
+          </div>
+          <div id="sp-table-list" class="sp-table-list"></div>
+        </div>
+        <p class="sp-note">取り込みはURL重複を既存として上書きし、キーワード分類を付与します。</p>
+      </section>
+    </main>
+
+    <div id="sp-toast" class="sp-toast"></div>
+    <script type="module" src="sidepanel.js"></script>
+  </body>
+</html>
+
+
+
