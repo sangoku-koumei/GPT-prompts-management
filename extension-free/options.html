@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GPTsプロンプト分類拡張機能フリー版</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="title">
+        <h1>GPTsプロンプト分類拡張機能フリー版</h1>
+        <span id="status" class="status">読み込み中...</span>
+      </div>
+    </header>
+
+    <div class="tabs">
+      <button id="tab-gpts" class="tab-button active">GPTs</button>
+      <button id="tab-prompts" class="tab-button">プロンプト</button>
+    </div>
+
+    <section id="section-gpts" class="tab-content active">
+      <div class="controls">
+        <button id="addGptsBtn">現在のタブを保存</button>
+        <div class="info">最大5つまで保存できます</div>
+      </div>
+      <div id="gptsList" class="list-container"></div>
+    </section>
+
+    <section id="section-prompts" class="tab-content">
+      <div class="controls">
+        <button id="addPromptBtn">プロンプトを追加</button>
+        <div class="info">最大5つまで保存できます</div>
+      </div>
+      <div id="promptsList" class="list-container"></div>
+    </section>
+
+    <div id="toast" class="toast"></div>
+    <script src="options.js" type="module"></script>
+  </body>
+</html>
+
+

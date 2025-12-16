@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "GPTsプロンプト分類拡張機能",
+  "description": "GPT一覧の分類・タグ付け・検索・スクレイプ管理ツール + プロンプト保存・管理機能",
+  "version": "0.2.0",
+  "permissions": [
+    "storage",
+    "scripting",
+    "activeTab",
+    "clipboardWrite",
+    "tabs",
+    "sidePanel"
+  ],
+  "host_permissions": [
+    "https://chat.openai.com/*",
+    "https://chatgpt.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "GPTs・プロンプト管理"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["default-data.json"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "gpts-prompt-classifier@example.com",
+      "strict_min_version": "109.0"
+    }
+  }
+}

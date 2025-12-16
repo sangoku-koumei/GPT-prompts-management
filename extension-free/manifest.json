@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "GPTsプロンプト分類拡張機能フリー版",
+  "description": "GPTsとプロンプトをそれぞれ5個ずつ保存できるシンプルな拡張機能",
+  "version": "1.0.0",
+  "permissions": [
+    "storage",
+    "scripting",
+    "activeTab",
+    "tabs",
+    "sidePanel"
+  ],
+  "host_permissions": [
+    "https://chat.openai.com/*",
+    "https://chatgpt.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "GPTs・プロンプト管理"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}
+
+
