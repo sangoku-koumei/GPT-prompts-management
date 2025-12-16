@@ -33,6 +33,7 @@ const uiState = {
   starOnly: false,
   pinnedOnly: false,
   category: "",
+  table: "",
   sort: "lastUsed",
 };
 
@@ -129,10 +130,11 @@ async function loadConfig() {
   const raw = stored[STORAGE_KEY];
   if (raw) {
     config = ensureConfig(raw);
-  } else {
-    config = structuredClone(DEFAULT_CONFIG);
-    await saveConfig();
+    return;
   }
+  config = structuredClone(DEFAULT_CONFIG);
+  await loadDefaultData();
+  await saveConfig();
 }
 
 async function saveConfig() {
@@ -241,6 +243,19 @@ function applyFilters(entries) {
   });
 }
 
+async function loadDefaultData() {
+  try {
+    const res = await fetch(api.runtime.getURL("default-data.json"));
+    if (!res.ok) return;
+    const data = await res.json();
+    const imported = ensureConfig(data);
+    mergeConfig(imported);
+    setStatus("デフォルトデータを読み込み");
+  } catch (e) {
+    console.error("デフォルトデータ読み込み失敗", e);
+  }
+}
+
 function sortEntries(entries) {
   const sorted = [...entries];
   sorted.sort((a, b) => {
@@ -251,6 +266,15 @@ function sortEntries(entries) {
         return a.name.localeCompare(b.name);
       case "nameDesc":
         return b.name.localeCompare(a.name);
+      case "idAsc":
+        return a.id.localeCompare(b.id);
+      case "idDesc":
+        return b.id.localeCompare(a.id);
+      case "tagAsc": {
+        const aTags = (a.tags || []).join(",").toLowerCase();
+        const bTags = (b.tags || []).join(",").toLowerCase();
+        return aTags.localeCompare(bTags);
+      }
       case "lastUsed":
       default: {
         const aTime = a.usage?.lastUsedAt ? new Date(a.usage.lastUsedAt).getTime() : 0;
@@ -379,6 +403,7 @@ function renderRow(g) {
 function renderCard(g) {
   const card = document.createElement("div");
   const lastUsed = g.usage?.lastUsedAt ? new Date(g.usage.lastUsedAt).toLocaleString() : "-";
+  const tableName = getTable(g);
   card.className = "card";
   card.innerHTML = `
     <div class="title-row">
@@ -600,7 +625,6 @@ async function scrapeActiveTab() {
       extra: {},
     });
 
-  addImportMeta(entry, "single");
     addImportMeta(entry, "single");
     classifyEntry(entry);
     upsertEntry(entry);
@@ -657,129 +681,93 @@ function scrapePage() {
   };
 }
 
-function upsertEntry(entry) {
-  const idxByUrl = config.gpts.findIndex((g) => g.url && g.url === entry.url);
-  if (idxByUrl >= 0) {
-    config.gpts[idxByUrl] = entry;
-    return;
-  }
-  const idxById = config.gpts.findIndex((g) => !entry.url && g.id === entry.id);
-  if (idxById >= 0) {
-    config.gpts[idxById] = entry;
-    return;
-  }
-  config.gpts.push(entry);
-}
-
-function findExisting(entry) {
-  return (
-    config.gpts.find((g) => g.url && entry.url && g.url === entry.url) ||
-    config.gpts.find((g) => !entry.url && g.id === entry.id) ||
-    null
-  );
-}
-
 async function bulkImportFromSidebar() {
-  try {
-    const [tab] = await api.tabs.query({ active: true, currentWindow: true });
-    if (!tab?.id) throw new Error("アクティブなタブが見つかりません");
-    const [{ result }] = await api.scripting.executeScript({
-      target: { tabId: tab.id },
-      func: scrapeSidebarEntries,
-    });
-    handleBulkResult(result, "sidebar");
-  } catch (err) {
-    console.error(err);
-    alert("サイドバー取り込みに失敗しました: " + err.message);
-  }
+  await bulkImportCommon("sidebar", scrapeSidebarEntries);
 }
 
 async function bulkImportFromPage() {
+  await bulkImportCommon("page", scrapePageEntries);
+}
+
+async function bulkImportCommon(source, scrapeFunc) {
   try {
     const [tab] = await api.tabs.query({ active: true, currentWindow: true });
     if (!tab?.id) throw new Error("アクティブなタブが見つかりません");
     const [{ result }] = await api.scripting.executeScript({
       target: { tabId: tab.id },
-      func: scrapePageEntries,
+      func: scrapeFunc,
     });
-    handleBulkResult(result, "page");
+    if (!Array.isArray(result) || result.length === 0) {
+      alert("取り込めるGPTが見つかりませんでした。");
+      return;
+    }
+
+    let added = 0;
+    let updated = 0;
+    for (const item of result) {
+      if (!item?.name || !item?.url) continue;
+      const entry = ensureEntry({
+        id: crypto.randomUUID(),
+        name: item.name,
+        url: item.url,
+        description: item.description || "",
+        instructions: item.instructions || item.description || "",
+        author: item.author || "",
+        tags: item.tags || [],
+        usage: { lastUsedAt: null, count: 0 },
+        favorite: false,
+        pinned: false,
+        extra: {},
+      });
+      addImportMeta(entry, source);
+      classifyEntry(entry);
+      const existed =
+        config.gpts.find((g) => g.url && g.url === entry.url) ||
+        config.gpts.find((g) => !entry.url && g.id === entry.id);
+      upsertEntry(entry);
+      if (existed) updated += 1;
+      else added += 1;
+    }
+
+    await saveConfig();
+    renderAll();
+    showToast(`取り込み: 新規 ${added} / 既存 ${updated}`);
   } catch (err) {
     console.error(err);
-    alert("ページ全件取り込みに失敗しました: " + err.message);
+    alert("取り込みに失敗しました: " + err.message);
   }
 }
 
-function handleBulkResult(result, source) {
-  if (!Array.isArray(result) || result.length === 0) {
-    alert("取り込めるGPTが見つかりませんでした。対象ページを開いて再試行してください。");
-    return;
-  }
-
-  let added = 0;
-  let updated = 0;
-
-  for (const item of result) {
-    if (!item?.name || !item?.url) continue;
-    const entry = ensureEntry({
-      id: crypto.randomUUID(),
-      name: item.name,
-      url: item.url,
-      description: item.description || "",
-      instructions: item.instructions || item.description || "",
-      author: item.author || "",
-      tags: item.tags || [],
-      usage: { lastUsedAt: null, count: 0 },
-      favorite: false,
-      pinned: false,
-      extra: {},
-    });
-    addImportMeta(entry, source);
-    classifyEntry(entry);
-    const existed = !!findExisting(entry);
-    upsertEntry(entry);
-    if (existed) {
-      updated += 1;
-    } else {
-      added += 1;
-    }
-  }
-
-  saveConfig().then(() => {
-    renderAll();
-    showToast(`取り込み完了: 新規 ${added} 件 / 既存 ${updated} 件`);
-  });
-}
-
-// 実行環境: ページ内（サイドバー想定）
+// サイドバーで使っているのと同じ簡易スクレイパー
 function scrapeSidebarEntries() {
   const anchors = Array.from(
     document.querySelectorAll('nav a[href*="/g/"], [data-testid="nav"] a[href*="/g/"]')
   );
+  const seen = new Set();
   const items = [];
   for (const a of anchors) {
     const url = a.href;
     const name = (a.textContent || "").trim();
     if (!url || !name) continue;
+    if (seen.has(url)) continue;
+    seen.add(url);
     items.push({ name, url });
   }
-  const seen = new Set();
-  return items.filter((it) => {
-    if (seen.has(it.url)) return false;
-    seen.add(it.url);
-    return true;
-  });
+  return items;
 }
 
-// 実行環境: My GPTs ページなど、ページ内のカード/リンクを全走査
 function scrapePageEntries() {
   const anchors = Array.from(document.querySelectorAll('a[href*="/g/"]'));
   const cards = Array.from(document.querySelectorAll("[data-testid='gizmo-card'], article"));
+  const seen = new Set();
   const items = [];
 
   for (const a of anchors) {
     const url = a.href;
     const name = (a.textContent || "").trim();
     if (!url || !name) continue;
+    if (seen.has(url)) continue;
+    seen.add(url);
     items.push({ name, url });
   }
 
@@ -794,15 +782,26 @@ function scrapePageEntries() {
     const desc =
       (card.querySelector("[data-testid='gizmo-description']")?.textContent || "").trim();
     if (!url || !name) continue;
+    if (seen.has(url)) continue;
+    seen.add(url);
     items.push({ name, url, description: desc });
   }
 
-  const seen = new Set();
-  return items.filter((it) => {
-    if (seen.has(it.url)) return false;
-    seen.add(it.url);
-    return true;
-  });
+  return items;
+}
+
+function upsertEntry(entry) {
+  const idxByUrl = config.gpts.findIndex((g) => g.url && g.url === entry.url);
+  if (idxByUrl >= 0) {
+    config.gpts[idxByUrl] = entry;
+    return;
+  }
+  const idxById = config.gpts.findIndex((g) => !entry.url && g.id === entry.id);
+  if (idxById >= 0) {
+    config.gpts[idxById] = entry;
+    return;
+  }
+  config.gpts.push(entry);
 }
 
 function toDict(cfg) {
@@ -830,12 +829,40 @@ function toDict(cfg) {
   };
 }
 
-function addImportMeta(entry, source) {
-  entry.extra = {
-    ...(entry.extra || {}),
-    importedAt: new Date().toISOString(),
-    source,
-  };
+function setStatus(text) {
+  els.status.textContent = text;
+}
+
+function escapeHtml(str) {
+  return (str || "").replace(/[&<>"']/g, (ch) => {
+    switch (ch) {
+      case "&":
+        return "&amp;";
+      case "<":
+        return "&lt;";
+      case ">":
+        return "&gt;";
+      case '"':
+        return "&quot;";
+      case "'":
+        return "&#39;";
+      default:
+        return ch;
+    }
+  });
+}
+
+function showToast(message) {
+  let toast = document.querySelector(".toast");
+  if (!toast) {
+    toast = document.createElement("div");
+    toast.className = "toast";
+    document.body.appendChild(toast);
+  }
+  toast.textContent = message;
+  toast.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove("show"), 1800);
 }
 
 function getTable(entry) {
@@ -900,39 +927,4 @@ function removeTable(name) {
   });
 }
 
-function setStatus(text) {
-  els.status.textContent = text;
-}
-
-function escapeHtml(str) {
-  return (str || "").replace(/[&<>"']/g, (ch) => {
-    switch (ch) {
-      case "&":
-        return "&amp;";
-      case "<":
-        return "&lt;";
-      case ">":
-        return "&gt;";
-      case '"':
-        return "&quot;";
-      case "'":
-        return "&#39;";
-      default:
-        return ch;
-    }
-  });
-}
-
-function showToast(message) {
-  let toast = document.querySelector(".toast");
-  if (!toast) {
-    toast = document.createElement("div");
-    toast.className = "toast";
-    document.body.appendChild(toast);
-  }
-  toast.textContent = message;
-  toast.classList.add("show");
-  clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => toast.classList.remove("show"), 1800);
-}
 

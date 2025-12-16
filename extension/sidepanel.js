@@ -15,9 +15,8 @@ const KEYWORD_RULES = [
 const state = {
   view: "main",
   query: "",
-  starOnly: false,
-  pinOnly: false,
   table: "",
+  selectedId: "",
   config: { version: 1, settings: {}, gpts: [] },
 };
 
@@ -56,14 +55,6 @@ function bindEvents() {
     state.query = e.target.value;
     renderList();
   });
-  document.getElementById("sp-star-only").addEventListener("change", (e) => {
-    state.starOnly = e.target.checked;
-    renderList();
-  });
-  document.getElementById("sp-pin-only").addEventListener("change", (e) => {
-    state.pinOnly = e.target.checked;
-    renderList();
-  });
   document.getElementById("sp-table-filter").addEventListener("change", (e) => {
     state.table = e.target.value;
     renderList();
@@ -78,7 +69,13 @@ function switchView(view) {
 
 async function loadConfig() {
   const stored = await api.storage.local.get(STORAGE_KEY);
-  state.config = ensureConfig(stored[STORAGE_KEY] || { version: 1, settings: {}, gpts: [] });
+  const raw = stored[STORAGE_KEY];
+  if (raw) {
+    state.config = ensureConfig(raw);
+  } else {
+    state.config = ensureConfig({ version: 1, settings: {}, gpts: [] });
+    await loadDefaultData();
+  }
   renderTableControls();
 }
 
@@ -140,128 +137,152 @@ function renderList() {
   const container = document.getElementById("sp-list");
   if (!container) return;
   const items = filterEntries(state.config.gpts);
+  syncSelection(items);
   if (items.length === 0) {
-    container.innerHTML = `<div class="sp-empty">該当なし</div>`;
+    const msg =
+      state.table || (state.config.settings?.tables || []).length === 0
+        ? "該当なし"
+        : "テーブルを選択してください";
+    container.innerHTML = `<div class="sp-empty">${msg}</div>`;
+    renderSelected(null);
     return;
   }
   const frag = document.createDocumentFragment();
-  items.slice(0, 50).forEach((g) => frag.appendChild(renderItem(g)));
+  items.slice(0, 100).forEach((g) => frag.appendChild(renderItem(g)));
   container.innerHTML = "";
   container.appendChild(frag);
+  const current = items.find((x) => x.id === state.selectedId) || items[0];
+  renderSelected(current);
 }
 
 function filterEntries(entries) {
   const q = normalize(state.query);
   return entries
     .filter((e) => {
-      if (state.starOnly && !e.favorite) return false;
-      if (state.pinOnly && !e.pinned) return false;
-      if (state.table && getTable(e) !== state.table) return false;
+      if (state.table) {
+        if (getTable(e) !== state.table) return false;
+      } else {
+        if (getTable(e)) return false;
+      }
       if (!q) return true;
-      const haystack = normalize(
-        [e.name, e.description, e.instructions].join(" ")
-      );
+      const haystack = normalize([e.name, e.description, e.instructions].join(" "));
       return haystack.includes(q);
     })
-    .sort((a, b) => {
-      // ピン→お気に入り→最終使用→名前
-      if (a.pinned !== b.pinned) return b.pinned - a.pinned;
-      if (a.favorite !== b.favorite) return b.favorite - a.favorite;
-      const at = a.usage?.lastUsedAt ? new Date(a.usage.lastUsedAt).getTime() : 0;
-      const bt = b.usage?.lastUsedAt ? new Date(b.usage.lastUsedAt).getTime() : 0;
-      if (at !== bt) return bt - at;
-      return a.name.localeCompare(b.name);
-    });
+    .sort((a, b) => a.name.localeCompare(b.name, "ja"));
 }
 
 function renderItem(g) {
-  const div = document.createElement("div");
-  div.className = "sp-item";
-  const lastUsed = g.usage?.lastUsedAt ? new Date(g.usage.lastUsedAt).toLocaleString() : "未使用";
-  const tableName = getTable(g);
-  div.innerHTML = `
-    <div>
-      <a class="title" href="${escapeHtml(g.url || "#")}" target="_blank" rel="noopener noreferrer">${escapeHtml(g.name)}</a>
-      ${g.favorite ? '<span class="badge">★</span>' : ""}
-      ${g.pinned ? '<span class="badge">📌</span>' : ""}
-      <div class="meta">${escapeHtml(g.description || "")}</div>
-      <div class="meta">使用: ${g.usage?.count ?? 0} / 最終: ${lastUsed}</div>
-      ${tableName ? `<div class="meta">テーブル: ${escapeHtml(tableName)}</div>` : ""}
-    </div>
-    <div class="ops">
-      <button data-act="fav">${g.favorite ? "★解除" : "★"}</button>
-      <button data-act="pin">${g.pinned ? "ピン解除" : "ピン"}</button>
-      <button data-act="copy">コピー</button>
-      <button data-act="table">テーブル</button>
+  const btn = document.createElement("button");
+  btn.className = "sp-item";
+  if (g.id === state.selectedId) btn.classList.add("selected");
+  btn.textContent = g.name || "(無題)";
+  btn.addEventListener("click", () => {
+    state.selectedId = g.id;
+    renderList();
+  });
+  btn.addEventListener("dblclick", () => {
+    if (g.url) window.open(g.url, "_blank", "noopener,noreferrer");
+  });
+  return btn;
+}
+
+function renderSelected(entry) {
+  const box = document.getElementById("sp-selected");
+  if (!box) return;
+  if (!entry) {
+    box.innerHTML = `<div class="label">未選択</div>`;
+    return;
+  }
+  box.innerHTML = `
+    <div class="label">${escapeHtml(entry.name)}</div>
+    <div class="actions">
+      <button id="sp-edit-entry">詳細/編集</button>
     </div>
   `;
-  const [favBtn, pinBtn, copyBtn, tableBtn] = div.querySelectorAll("button");
-  favBtn.addEventListener("click", () => toggleFavorite(g.id));
-  pinBtn.addEventListener("click", () => togglePinned(g.id));
-  copyBtn.addEventListener("click", () => copyToClipboard(g.url || ""));
-  tableBtn.addEventListener("click", () => chooseTableFor(g.id));
-  return div;
+  const editBtn = document.getElementById("sp-edit-entry");
+  editBtn?.addEventListener("click", () => editEntry(entry.id));
 }
 
-async function toggleFavorite(id) {
-  const e = state.config.gpts.find((x) => x.id === id);
-  if (!e) return;
-  e.favorite = !e.favorite;
-  await saveConfig();
-  renderList();
-}
-
-async function togglePinned(id) {
-  const e = state.config.gpts.find((x) => x.id === id);
-  if (!e) return;
-  e.pinned = !e.pinned;
-  await saveConfig();
-  renderList();
-}
-
-async function chooseTableFor(id) {
-  const e = state.config.gpts.find((x) => x.id === id);
-  if (!e) return;
-  const tables = Array.isArray(state.config.settings?.tables) ? state.config.settings.tables : [];
-  const choice = prompt(`テーブルを入力/選択 (${tables.join(", ")})`, getTable(e) || "");
-  if (choice === null) return;
-  const name = choice.trim();
-  setTable(e, name);
-  if (name && !tables.includes(name)) {
-    state.config.settings.tables = [...tables, name];
-    renderTableControls();
+function syncSelection(items) {
+  if (!state.selectedId && items.length > 0) {
+    state.selectedId = items[0].id;
+    return;
   }
-  await saveConfig();
-  renderList();
-}
-
-async function copyToClipboard(text) {
-  try {
-    await navigator.clipboard.writeText(text);
-    showToast("コピーしました");
-  } catch (err) {
-    console.error(err);
-    alert("コピーに失敗しました");
+  if (state.selectedId && !items.find((x) => x.id === state.selectedId)) {
+    state.selectedId = items.length ? items[0].id : "";
   }
 }
 
-function buildEntry(item, source) {
-  const entry = ensureEntry({
-    id: crypto.randomUUID(),
-    name: item.name,
-    url: item.url,
-    description: item.description || "",
-    instructions: item.instructions || item.description || "",
-    author: item.author || "",
-    tags: item.tags || [],
-    usage: { lastUsedAt: null, count: 0 },
-    favorite: false,
-    pinned: false,
-    extra: {},
+function renderTableControls() {
+  const tables = Array.isArray(state.config.settings?.tables)
+    ? state.config.settings.tables
+    : [];
+  const filter = document.getElementById("sp-table-filter");
+  if (filter) {
+    filter.innerHTML = "";
+    const optAll = document.createElement("option");
+    optAll.value = "";
+    optAll.textContent = tables.length ? "テーブル未指定" : "テーブル未設定";
+    filter.appendChild(optAll);
+    tables.forEach((t) => {
+      const opt = document.createElement("option");
+      opt.value = t;
+      opt.textContent = t;
+      if (state.table === t) opt.selected = true;
+      filter.appendChild(opt);
+    });
+    if (!state.table && tables.length > 0) {
+      state.table = tables[0];
+      filter.value = state.table;
+    }
+  }
+
+  const list = document.getElementById("sp-table-list");
+  if (list) {
+    list.innerHTML = "";
+    tables.forEach((t) => {
+      const row = document.createElement("div");
+      row.className = "sp-table-chip";
+      row.innerHTML = `<span>${t}</span><button data-name="${t}">削除</button>`;
+      row.querySelector("button")?.addEventListener("click", () => removeTable(t));
+      list.appendChild(row);
+    });
+  }
+}
+
+function addTable() {
+  const input = document.getElementById("sp-table-input");
+  const name = input?.value.trim();
+  if (!name) return;
+  const tables = Array.isArray(state.config.settings?.tables)
+    ? [...state.config.settings.tables]
+    : [];
+  if (!tables.includes(name)) {
+    tables.push(name);
+    state.config.settings.tables = tables;
+    saveConfig().then(() => {
+      renderTableControls();
+      renderList();
+      showToast("テーブルを追加しました");
+    });
+  }
+  if (input) input.value = "";
+}
+
+function removeTable(name) {
+  const tables = Array.isArray(state.config.settings?.tables)
+    ? state.config.settings.tables.filter((t) => t !== name)
+    : [];
+  state.config.settings.tables = tables;
+  state.config.gpts.forEach((e) => {
+    if (getTable(e) === name) {
+      setTable(e, "");
+    }
   });
-  addImportMeta(entry, source);
-  classifyEntry(entry);
-  return entry;
+  saveConfig().then(() => {
+    renderTableControls();
+    renderList();
+  });
 }
 
 async function saveEntry(entry) {
@@ -306,6 +327,25 @@ function ensureEntry(item) {
   };
 }
 
+function buildEntry(item, source) {
+  const entry = ensureEntry({
+    id: crypto.randomUUID(),
+    name: item.name,
+    url: item.url,
+    description: item.description || "",
+    instructions: item.instructions || item.description || "",
+    author: item.author || "",
+    tags: item.tags || [],
+    usage: { lastUsedAt: null, count: 0 },
+    favorite: false,
+    pinned: false,
+    extra: {},
+  });
+  addImportMeta(entry, source);
+  classifyEntry(entry);
+  return entry;
+}
+
 async function saveConfig() {
   await api.storage.local.set({ [STORAGE_KEY]: state.config });
 }
@@ -341,67 +381,6 @@ function getTable(entry) {
 
 function setTable(entry, tableName) {
   entry.extra = { ...(entry.extra || {}), table: tableName };
-}
-
-function renderTableControls() {
-  const tables = Array.isArray(state.config.settings?.tables)
-    ? state.config.settings.tables
-    : [];
-  const filter = document.getElementById("sp-table-filter");
-  filter.innerHTML = "";
-  const optAll = document.createElement("option");
-  optAll.value = "";
-  optAll.textContent = "全テーブル";
-  filter.appendChild(optAll);
-  tables.forEach((t) => {
-    const opt = document.createElement("option");
-    opt.value = t;
-    opt.textContent = t;
-    if (state.table === t) opt.selected = true;
-    filter.appendChild(opt);
-  });
-
-  const list = document.getElementById("sp-table-list");
-  list.innerHTML = "";
-  tables.forEach((t) => {
-    const row = document.createElement("div");
-    row.className = "sp-table-chip";
-    row.innerHTML = `<span>${t}</span><button data-name="${t}">削除</button>`;
-    row.querySelector("button").addEventListener("click", () => removeTable(t));
-    list.appendChild(row);
-  });
-}
-
-function addTable() {
-  const input = document.getElementById("sp-table-input");
-  const name = input.value.trim();
-  if (!name) return;
-  const tables = Array.isArray(state.config.settings?.tables)
-    ? [...state.config.settings.tables]
-    : [];
-  if (!tables.includes(name)) {
-    tables.push(name);
-    state.config.settings.tables = tables;
-    saveConfig();
-    renderTableControls();
-  }
-  input.value = "";
-}
-
-function removeTable(name) {
-  const tables = Array.isArray(state.config.settings?.tables)
-    ? state.config.settings.tables.filter((t) => t !== name)
-    : [];
-  state.config.settings.tables = tables;
-  // テーブルが消えたエントリのtableを空に
-  state.config.gpts.forEach((e) => {
-    if (getTable(e) === name) {
-      setTable(e, "");
-    }
-  });
-  saveConfig();
-  renderTableControls();
-  renderList();
 }
 
 function normalize(text) {
@@ -441,6 +420,38 @@ function showToast(message) {
 function setStatus(text) {
   const el = document.getElementById("sp-status");
   if (el) el.textContent = text;
+}
+
+function escapeHtml(str) {
+  return (str || "").replace(/[&<>"']/g, (ch) => {
+    switch (ch) {
+      case "&":
+        return "&amp;";
+      case "<":
+        return "&lt;";
+      case ">":
+        return "&gt;";
+      case '"':
+        return "&quot;";
+      case "'":
+        return "&#39;";
+      default:
+        return ch;
+    }
+  });
+}
+
+async function loadDefaultData() {
+  try {
+    const res = await fetch(api.runtime.getURL("default-data.json"));
+    if (!res.ok) return;
+    const data = await res.json();
+    const cfg = ensureConfig(data);
+    state.config = cfg;
+    await api.storage.local.set({ [STORAGE_KEY]: cfg });
+  } catch (e) {
+    console.error("デフォルトデータ読み込み失敗", e);
+  }
 }
 
 // === ページ内で実行される関数群 ===
@@ -538,6 +549,5 @@ function scrapePageEntries() {
 
   return items;
 }
-
 
 

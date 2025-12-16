@@ -133,8 +133,8 @@ button:hover {
 }
 
 .sp-list {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
   gap: 8px;
 }
 
@@ -142,44 +142,42 @@ button:hover {
   background: #ffffff;
   border: 1px solid #e0e6ed;
   border-radius: 8px;
-  padding: 10px;
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 8px;
-}
-
-.sp-item .meta {
-  color: #6b7280;
-  font-size: 12px;
-}
-
-.sp-item .title {
-  color: #2563eb;
+  padding: 10px 8px;
+  text-align: center;
   font-weight: 600;
+  color: #2563eb;
   text-decoration: none;
-}
-
-.sp-item .ops {
   display: flex;
-  gap: 6px;
-  flex-wrap: wrap;
-  justify-content: flex-end;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
 }
 
-.sp-item .ops button {
-  width: auto;
-  padding: 6px 8px;
-  font-size: 12px;
+.sp-item.selected {
+  border-color: #2563eb;
+  background: #e8f1ff;
 }
 
-.badge {
-  display: inline-block;
-  padding: 2px 6px;
-  border-radius: 6px;
-  font-size: 11px;
-  background: #e5ecf6;
-  color: #1f2933;
-  margin-left: 4px;
+.sp-selected {
+  padding: 10px 12px;
+  background: #ffffff;
+  border: 1px solid #e0e6ed;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 48px;
+}
+
+.sp-selected .label {
+  font-weight: 600;
+}
+
+.sp-selected .actions {
+  display: flex;
+  gap: 8px;
 }
 
 .hidden {
@@ -195,6 +193,5 @@ button:hover {
   font-size: 12px;
   margin: 0;
 }
-
 
 

@@ -29,6 +29,12 @@
   "side_panel": {
     "default_path": "sidepanel.html"
   },
+  "web_accessible_resources": [
+    {
+      "resources": ["default-data.json"],
+      "matches": ["<all_urls>"]
+    }
+  ],
   "browser_specific_settings": {
     "gecko": {
       "id": "gpts-classifier@example.com",
@@ -36,4 +42,5 @@
     }
   }
 }
+
 

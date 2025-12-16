@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "settings": {
+    "defaultSort": "lastUsed",
+    "language": "ja",
+    "ollamaModel": "llama3.1",
+    "ollamaBaseUrl": "http://localhost:11434",
+    "tables": []
+  },
+  "gpts": [
+    {
+      "id": "english-mail-sample",
+      "name": "英語メール作成GPT（サンプル）",
+      "description": "日本語のビジネスメール文面から、丁寧な英語メールを作成するサンプルGPT。",
+      "instructions": "ユーザーの日本語入力を読み、適切な英語ビジネスメールに変換してください。",
+      "url": "https://chat.openai.com/g/gpt-sample-english-mail",
+      "author": "Sample Author",
+      "tags": ["英語", "メール", "仕事"],
+      "category": "仕事/メール",
+      "workspaces": ["仕事"],
+      "favorite": true,
+      "pinned": false,
+      "usage": { "lastUsedAt": null, "count": 0 },
+      "extra": {}
+    },
+    {
+      "id": "python-helper-sample",
+      "name": "Pythonコードヘルパー（サンプル）",
+      "description": "Pythonコードの解説やデバッグを手伝うサンプルGPT。",
+      "instructions": "ユーザーのPythonコードを読み、改善点やバグを指摘し、修正版を提案してください。",
+      "url": "https://chat.openai.com/g/gpt-sample-python-helper",
+      "author": "Sample Author",
+      "tags": ["Python", "プログラミング"],
+      "category": "開発/Python",
+      "workspaces": ["仕事", "学習"],
+      "favorite": false,
+      "pinned": false,
+      "usage": { "lastUsedAt": null, "count": 0 },
+      "extra": {}
+    }
+  ]
+}
+

@@ -89,6 +89,42 @@ button:hover {
   width: auto;
 }
 
+.tag-filter {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px 16px;
+}
+
+.tag-filter__label {
+  min-width: 120px;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.tag-filter__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  padding: 6px 10px;
+  border-radius: 14px;
+  background: #e5ecf6;
+  color: #1f2933;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.1s ease;
+  font-size: 13px;
+}
+
+.chip.selected {
+  background: #3b82f6;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
 .table-manager {
   padding: 10px 16px;
   display: flex;
@@ -143,42 +179,6 @@ button:hover {
 .tm-chip button {
   padding: 4px 6px;
   font-size: 12px;
-}
-
-.tag-filter {
-  display: flex;
-  align-items: flex-start;
-  gap: 8px;
-  padding: 10px 16px;
-}
-
-.tag-filter__label {
-  min-width: 120px;
-  color: #6b7280;
-  font-size: 13px;
-}
-
-.tag-filter__chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.chip {
-  padding: 6px 10px;
-  border-radius: 14px;
-  background: #e5ecf6;
-  color: #1f2933;
-  cursor: pointer;
-  border: 1px solid transparent;
-  transition: all 0.1s ease;
-  font-size: 13px;
-}
-
-.chip.selected {
-  background: #3b82f6;
-  color: #ffffff;
-  border-color: #2563eb;
 }
 
 .layout {
@@ -358,6 +358,5 @@ button:hover {
   opacity: 1;
   transform: translateY(0);
 }
-
 
 
