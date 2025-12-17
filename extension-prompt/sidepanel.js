@@ -17,54 +17,210 @@ const state = {
   query: "",
   table: "",
   selectedId: "",
-  config: { version: 1, settings: {}, gpts: [] },
+  config: { version: 1, settings: {}, gpts: [], prompts: [] },
+  currentMode: "gpts",
+  promptQuery: "",
+  promptTable: "",
+  promptSelectedId: "",
+  editingPromptId: null,
 };
 
 let toastTimer = null;
 
 document.addEventListener("DOMContentLoaded", async () => {
+  console.log("sidepanel.js: DOMContentLoaded 開始");
   try {
-    bindEvents();
+    console.log("sidepanel.js: loadConfig 開始");
     await loadConfig();
+    console.log("sidepanel.js: bindEvents 開始");
+    bindEvents();
+    console.log("sidepanel.js: renderList 開始");
     renderList();
-    setStatus(`準備完了 (${state.config.gpts.length}件)`);
+    console.log("sidepanel.js: 初期化完了");
+    setStatus(`準備完了 (GPTs: ${state.config.gpts.length}件, プロンプト: ${(state.config.prompts || []).length}件)`);
   } catch (e) {
-    console.error(e);
-    setStatus("エラー: " + (e?.message || e));
+    console.error("初期化エラー:", e);
+    console.error("エラースタック:", e.stack);
+    setStatus("エラー: " + (e?.message || String(e)));
     showToast("初期化に失敗しました。再読み込みしてください。");
   }
 });
 
 function bindEvents() {
-  document.getElementById("sp-open-options").addEventListener("click", () => api.runtime.openOptionsPage());
-  document.getElementById("sp-scrape").addEventListener("click", scrapeSingle);
-  document.getElementById("sp-scrape-sidebar").addEventListener("click", () => bulkImport("sidebar"));
-  document.getElementById("sp-scrape-page").addEventListener("click", () => bulkImport("page"));
-  document.getElementById("sp-open-settings").addEventListener("click", () => switchView("settings"));
-  document.getElementById("sp-back").addEventListener("click", () => switchView("main"));
-  document.getElementById("sp-add-table").addEventListener("click", addTable);
+  const openOptions = document.getElementById("sp-open-options");
+  if (openOptions) openOptions.addEventListener("click", () => api.runtime.openOptionsPage());
+  
+  const scrape = document.getElementById("sp-scrape");
+  if (scrape) scrape.addEventListener("click", scrapeSingle);
+  
+  const scrapeSidebar = document.getElementById("sp-scrape-sidebar");
+  if (scrapeSidebar) scrapeSidebar.addEventListener("click", () => bulkImport("sidebar"));
+  
+  const scrapePage = document.getElementById("sp-scrape-page");
+  if (scrapePage) scrapePage.addEventListener("click", () => bulkImport("page"));
+  
+  const openSettings = document.getElementById("sp-open-settings");
+  if (openSettings) openSettings.addEventListener("click", () => switchView("settings"));
+  
+  const back = document.getElementById("sp-back");
+  if (back) back.addEventListener("click", () => switchView("main"));
+  
+  const addTableBtn = document.getElementById("sp-add-table");
+  if (addTableBtn) addTableBtn.addEventListener("click", addTable);
+  
   const tableInput = document.getElementById("sp-table-input");
-  tableInput.addEventListener("keypress", (e) => {
-    if (e.key === "Enter") {
-      addTable();
-    }
-  });
+  if (tableInput) {
+    tableInput.addEventListener("keypress", (e) => {
+      if (e.key === "Enter") {
+        addTable();
+      }
+    });
+  }
 
   const search = document.getElementById("sp-search");
-  search.addEventListener("input", (e) => {
-    state.query = e.target.value;
-    renderList();
-  });
-  document.getElementById("sp-table-filter").addEventListener("change", (e) => {
-    state.table = e.target.value;
-    renderList();
-  });
+  if (search) {
+    search.addEventListener("input", (e) => {
+      state.query = e.target.value;
+      renderList();
+    });
+  }
+  
+  const tableFilter = document.getElementById("sp-table-filter");
+  if (tableFilter) {
+    tableFilter.addEventListener("change", (e) => {
+      state.table = e.target.value;
+      renderList();
+    });
+  }
+
+  // タブ切り替え
+  const tabGpts = document.getElementById("sp-tab-gpts");
+  console.log("sp-tab-gpts要素:", tabGpts);
+  if (tabGpts) {
+    tabGpts.addEventListener("click", () => {
+      console.log("GPTsタブがクリックされました");
+      switchMode("gpts");
+    });
+  } else {
+    console.error("sp-tab-gpts要素が見つかりません");
+  }
+  
+  const tabPrompts = document.getElementById("sp-tab-prompts");
+  console.log("sp-tab-prompts要素:", tabPrompts);
+  if (tabPrompts) {
+    tabPrompts.addEventListener("click", () => {
+      console.log("プロンプトタブがクリックされました");
+      switchMode("prompts");
+    });
+  } else {
+    console.error("sp-tab-prompts要素が見つかりません");
+  }
+
+  // プロンプト関連
+  const promptAdd = document.getElementById("sp-prompt-add");
+  console.log("sp-prompt-add要素:", promptAdd);
+  if (promptAdd) {
+    promptAdd.addEventListener("click", () => {
+      console.log("プロンプト追加ボタンがクリックされました");
+      openPromptModal();
+    });
+  } else {
+    console.error("sp-prompt-add要素が見つかりません");
+  }
+  
+  const promptSearch = document.getElementById("sp-prompt-search");
+  if (promptSearch) {
+    promptSearch.addEventListener("input", (e) => {
+      state.promptQuery = e.target.value;
+      renderPromptList();
+    });
+  }
+  
+  const promptTableFilter = document.getElementById("sp-prompt-table-filter");
+  if (promptTableFilter) {
+    promptTableFilter.addEventListener("change", (e) => {
+      state.promptTable = e.target.value;
+      renderPromptList();
+    });
+  }
+
+  // モーダル
+  const modalClose = document.getElementById("sp-modal-close");
+  if (modalClose) modalClose.addEventListener("click", closePromptModal);
+  
+  const modalCancel = document.getElementById("sp-modal-cancel");
+  if (modalCancel) modalCancel.addEventListener("click", closePromptModal);
+  
+  const modalSave = document.getElementById("sp-modal-save");
+  if (modalSave) modalSave.addEventListener("click", savePrompt);
 }
 
 function switchView(view) {
   state.view = view;
-  document.getElementById("view-main").classList.toggle("hidden", view !== "main");
-  document.getElementById("view-settings").classList.toggle("hidden", view !== "settings");
+  const viewMain = document.getElementById("view-main");
+  const viewSettings = document.getElementById("view-settings");
+  const viewPrompts = document.getElementById("view-prompts");
+  
+  if (viewMain) viewMain.classList.toggle("hidden", view !== "main");
+  if (viewSettings) viewSettings.classList.toggle("hidden", view !== "settings");
+  if (viewPrompts) viewPrompts.classList.toggle("hidden", view !== "prompts");
+  
+  // settingsビューでは、mainとpromptsを非表示にする
+  if (view === "settings") {
+    if (viewMain) viewMain.classList.add("hidden");
+    if (viewPrompts) viewPrompts.classList.add("hidden");
+  }
+}
+
+function switchMode(mode) {
+  console.log("switchMode called with:", mode);
+  state.currentMode = mode;
+  state.view = "main"; // モード切り替え時はmainビューに戻す
+  
+  const tabGpts = document.getElementById("sp-tab-gpts");
+  const tabPrompts = document.getElementById("sp-tab-prompts");
+  const viewMain = document.getElementById("view-main");
+  const viewPrompts = document.getElementById("view-prompts");
+  const viewSettings = document.getElementById("view-settings");
+  
+  if (tabGpts) {
+    if (mode === "gpts") {
+      tabGpts.classList.add("active");
+    } else {
+      tabGpts.classList.remove("active");
+    }
+  }
+  if (tabPrompts) {
+    if (mode === "prompts") {
+      tabPrompts.classList.add("active");
+    } else {
+      tabPrompts.classList.remove("active");
+    }
+  }
+  if (viewMain) {
+    if (mode === "gpts") {
+      viewMain.classList.remove("hidden");
+    } else {
+      viewMain.classList.add("hidden");
+    }
+  }
+  if (viewPrompts) {
+    if (mode === "prompts") {
+      viewPrompts.classList.remove("hidden");
+    } else {
+      viewPrompts.classList.add("hidden");
+    }
+  }
+  if (viewSettings) {
+    viewSettings.classList.add("hidden");
+  }
+  
+  if (mode === "prompts") {
+    renderPromptList();
+    renderPromptTableControls();
+  } else {
+    renderList();
+  }
 }
 
 async function loadConfig() {
@@ -73,10 +229,12 @@ async function loadConfig() {
   if (raw) {
     state.config = ensureConfig(raw);
   } else {
-    state.config = ensureConfig({ version: 1, settings: {}, gpts: [] });
+    state.config = ensureConfig({ version: 1, settings: {}, gpts: [], prompts: [] });
     await loadDefaultData();
   }
   renderTableControls();
+  renderPromptTableControls();
+  return state.config;
 }
 
 async function scrapeSingle() {
@@ -306,6 +464,19 @@ function ensureConfig(raw) {
   };
 }
 
+function ensurePrompt(item) {
+  return {
+    id: String(item.id || crypto.randomUUID()),
+    title: String(item.title || "無題"),
+    content: String(item.content || ""),
+    tags: Array.isArray(item.tags) ? [...item.tags] : [],
+    table: String(item.table || ""),
+    createdAt: item.createdAt || new Date().toISOString(),
+    updatedAt: item.updatedAt || new Date().toISOString(),
+    extra: typeof item.extra === "object" && item.extra !== null ? { ...item.extra } : {},
+  };
+}
+
 function ensureEntry(item) {
   const usage = item.usage || {};
   return {
@@ -324,19 +495,6 @@ function ensureEntry(item) {
       lastUsedAt: usage.lastUsedAt || null,
       count: Number.isFinite(usage.count) ? usage.count : 0,
     },
-    extra: typeof item.extra === "object" && item.extra !== null ? { ...item.extra } : {},
-  };
-}
-
-function ensurePrompt(item) {
-  return {
-    id: String(item.id || crypto.randomUUID()),
-    title: String(item.title || "無題"),
-    content: String(item.content || ""),
-    tags: Array.isArray(item.tags) ? [...item.tags] : [],
-    table: String(item.table || ""),
-    createdAt: item.createdAt || new Date().toISOString(),
-    updatedAt: item.updatedAt || new Date().toISOString(),
     extra: typeof item.extra === "object" && item.extra !== null ? { ...item.extra } : {},
   };
 }
@@ -566,4 +724,231 @@ function scrapePageEntries() {
   }
 
   return items;
+}
+
+// プロンプト関連の関数
+function renderPromptList() {
+  const container = document.getElementById("sp-prompt-list");
+  if (!container) return;
+  const items = filterPrompts(state.config.prompts || []);
+  syncPromptSelection(items);
+  if (items.length === 0) {
+    container.innerHTML = `<div class="sp-empty">プロンプトがありません</div>`;
+    renderPromptSelected(null);
+    return;
+  }
+  const frag = document.createDocumentFragment();
+  items.slice(0, 100).forEach((p) => frag.appendChild(renderPromptItem(p)));
+  container.innerHTML = "";
+  container.appendChild(frag);
+  const current = items.find((x) => x.id === state.promptSelectedId) || items[0];
+  renderPromptSelected(current);
+}
+
+function filterPrompts(prompts) {
+  const q = normalize(state.promptQuery);
+  return prompts
+    .filter((p) => {
+      if (state.promptTable && p.table !== state.promptTable) return false;
+      if (!q) return true;
+      const haystack = normalize([p.title, p.content, (p.tags || []).join(" ")].join(" "));
+      return haystack.includes(q);
+    })
+    .sort((a, b) => new Date(b.updatedAt) - new Date(a.updatedAt));
+}
+
+function renderPromptItem(p) {
+  const btn = document.createElement("button");
+  btn.className = "sp-item";
+  if (p.id === state.promptSelectedId) btn.classList.add("selected");
+  btn.textContent = p.title || "(無題)";
+  btn.addEventListener("click", () => {
+    state.promptSelectedId = p.id;
+    renderPromptList();
+  });
+  btn.addEventListener("dblclick", () => {
+    copyPromptToClipboard(p.content);
+  });
+  return btn;
+}
+
+function renderPromptSelected(prompt) {
+  const box = document.getElementById("sp-prompt-selected");
+  if (!box) return;
+  if (!prompt) {
+    box.innerHTML = `<div class="label">未選択</div>`;
+    return;
+  }
+  box.innerHTML = `
+    <div style="flex: 1;">
+      <div class="label">${escapeHtml(prompt.title)}</div>
+      <div class="sp-selected-content">${escapeHtml(prompt.content)}</div>
+      ${(prompt.tags || []).length > 0 ? `<div style="margin-top: 8px;">${(prompt.tags || []).map((t) => `<span class="tag" style="margin-right: 4px; padding: 3px 8px; border-radius: 10px; background: #e4f1ff; color: #1f2933; font-size: 12px;">${escapeHtml(t)}</span>`).join("")}</div>` : ""}
+      ${prompt.table ? `<div style="margin-top: 4px;"><span class="badge" style="padding: 2px 6px; border-radius: 6px; font-size: 11px; background: #e5ecf6; color: #1f2933;">${escapeHtml(prompt.table)}</span></div>` : ""}
+    </div>
+    <div class="actions actions-vertical">
+      <button id="sp-prompt-edit">編集</button>
+      <button id="sp-prompt-paste">クリップボードにコピー</button>
+    </div>
+  `;
+  document.getElementById("sp-prompt-edit")?.addEventListener("click", () => openPromptModal(prompt.id));
+  document.getElementById("sp-prompt-paste")?.addEventListener("click", () => copyPromptToClipboard(prompt.content));
+}
+
+function syncPromptSelection(items) {
+  if (!state.promptSelectedId && items.length > 0) {
+    state.promptSelectedId = items[0].id;
+    return;
+  }
+  if (state.promptSelectedId && !items.find((x) => x.id === state.promptSelectedId)) {
+    state.promptSelectedId = items.length ? items[0].id : "";
+  }
+}
+
+function renderPromptTableControls() {
+  const tables = Array.isArray(state.config.settings?.tables) ? state.config.settings.tables : [];
+  const filter = document.getElementById("sp-prompt-table-filter");
+  if (filter) {
+    filter.innerHTML = "";
+    const optAll = document.createElement("option");
+    optAll.value = "";
+    optAll.textContent = tables.length ? "テーブル未指定" : "テーブル未設定";
+    filter.appendChild(optAll);
+    tables.forEach((t) => {
+      const opt = document.createElement("option");
+      opt.value = t;
+      opt.textContent = t;
+      if (state.promptTable === t) opt.selected = true;
+      filter.appendChild(opt);
+    });
+  }
+}
+
+function openPromptModal(promptId = null) {
+  console.log("openPromptModal called with promptId:", promptId);
+  const modal = document.getElementById("sp-modal");
+  const titleInput = document.getElementById("sp-modal-title-input");
+  const contentInput = document.getElementById("sp-modal-content-input");
+  const tagsInput = document.getElementById("sp-modal-tags-input");
+  const tableInput = document.getElementById("sp-modal-table-input");
+  const modalTitle = document.getElementById("sp-modal-title");
+
+  console.log("モーダル要素:", { modal, titleInput, contentInput, tagsInput, tableInput, modalTitle });
+
+  if (!modal || !titleInput || !contentInput || !tagsInput || !tableInput || !modalTitle) {
+    console.error("モーダルの要素が見つかりません", { modal, titleInput, contentInput, tagsInput, tableInput, modalTitle });
+    return;
+  }
+
+  state.editingPromptId = promptId;
+
+  // テーブル選択肢を更新
+  const tables = Array.isArray(state.config.settings?.tables) ? state.config.settings.tables : [];
+  tableInput.innerHTML = '<option value="">テーブル指定なし</option>';
+  tables.forEach((t) => {
+    const opt = document.createElement("option");
+    opt.value = t;
+    opt.textContent = t;
+    tableInput.appendChild(opt);
+  });
+
+  if (promptId) {
+    const prompt = (state.config.prompts || []).find((p) => p.id === promptId);
+    if (prompt) {
+      modalTitle.textContent = "プロンプト編集";
+      titleInput.value = prompt.title;
+      contentInput.value = prompt.content;
+      tagsInput.value = (prompt.tags || []).join(", ");
+      tableInput.value = prompt.table || "";
+    }
+  } else {
+    modalTitle.textContent = "プロンプト追加";
+    titleInput.value = "";
+    contentInput.value = "";
+    tagsInput.value = "";
+    tableInput.value = "";
+  }
+
+  // モーダルを確実に表示
+  modal.classList.remove("hidden");
+  modal.style.display = "flex";
+  console.log("モーダルを表示しました", modal.style.display, modal.classList);
+  setTimeout(() => {
+    titleInput.focus();
+  }, 100);
+}
+
+function closePromptModal() {
+  const modal = document.getElementById("sp-modal");
+  if (modal) {
+    modal.classList.add("hidden");
+    modal.style.display = "none";
+  }
+  state.editingPromptId = null;
+}
+
+async function savePrompt() {
+  const titleInput = document.getElementById("sp-modal-title-input");
+  const contentInput = document.getElementById("sp-modal-content-input");
+  const tagsInput = document.getElementById("sp-modal-tags-input");
+  const tableInput = document.getElementById("sp-modal-table-input");
+
+  if (!titleInput || !contentInput || !tagsInput || !tableInput) {
+    console.error("モーダルの入力欄が見つかりません");
+    return;
+  }
+
+  const title = titleInput.value.trim();
+  const content = contentInput.value.trim();
+  const tagsStr = tagsInput.value.trim();
+  const table = tableInput.value.trim();
+
+  if (!title || !content) {
+    alert("タイトルとプロンプト内容は必須です");
+    return;
+  }
+
+  const tags = tagsStr.split(",").map((t) => t.trim()).filter(Boolean);
+  const allTags = tags.sort();
+
+  if (!state.config.prompts) state.config.prompts = [];
+
+  if (state.editingPromptId) {
+    const prompt = state.config.prompts.find((p) => p.id === state.editingPromptId);
+    if (prompt) {
+      prompt.title = title;
+      prompt.content = content;
+      prompt.tags = allTags;
+      prompt.table = table;
+      prompt.updatedAt = new Date().toISOString();
+    }
+  } else {
+    const prompt = ensurePrompt({
+      id: crypto.randomUUID(),
+      title,
+      content,
+      tags: allTags,
+      table,
+      createdAt: new Date().toISOString(),
+      updatedAt: new Date().toISOString(),
+      extra: {},
+    });
+    state.config.prompts.push(prompt);
+  }
+
+  await saveConfig();
+  closePromptModal();
+  renderPromptList();
+  renderPromptTableControls();
+  showToast(state.editingPromptId ? "プロンプトを更新しました" : "プロンプトを追加しました");
+}
+
+async function copyPromptToClipboard(promptText) {
+  try {
+    await navigator.clipboard.writeText(promptText);
+    showToast("クリップボードにコピーしました");
+  } catch (err) {
+    console.error("Copy error:", err);
+    alert("クリップボードへのコピーに失敗しました: " + err.message);
+  }
 }

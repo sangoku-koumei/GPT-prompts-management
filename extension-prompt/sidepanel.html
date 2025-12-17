@@ -13,6 +13,10 @@
     </header>
 
     <main class="sp-main">
+      <div class="sp-tabs">
+        <button id="sp-tab-gpts" class="sp-tab-button active">GPTs</button>
+        <button id="sp-tab-prompts" class="sp-tab-button">プロンプト</button>
+      </div>
       <section id="view-main">
         <div class="sp-row">
           <input id="sp-search" type="search" placeholder="検索 (タイトル/説明/指示文)" />
@@ -23,6 +27,17 @@
         </div>
         <div id="sp-selected" class="sp-selected">未選択</div>
         <div id="sp-list" class="sp-list">読み込み中...</div>
+      </section>
+      <section id="view-prompts" class="hidden">
+        <div class="sp-row">
+          <input id="sp-prompt-search" type="search" placeholder="プロンプトを検索" />
+        </div>
+        <div class="sp-row sp-inline">
+          <select id="sp-prompt-table-filter"></select>
+          <button id="sp-prompt-add" class="ghost">プロンプト追加</button>
+        </div>
+        <div id="sp-prompt-selected" class="sp-selected">未選択</div>
+        <div id="sp-prompt-list" class="sp-list">読み込み中...</div>
       </section>
 
       <section id="view-settings" class="hidden">
@@ -49,6 +64,38 @@
     </main>
 
     <div id="sp-toast" class="sp-toast"></div>
+    <div id="sp-modal" class="sp-modal hidden">
+      <div class="sp-modal-content">
+        <div class="sp-modal-header">
+          <h3 id="sp-modal-title">プロンプト追加</h3>
+          <button id="sp-modal-close" class="sp-modal-close">×</button>
+        </div>
+        <div class="sp-modal-body">
+          <div class="sp-form-row">
+            <label>タイトル:</label>
+            <input id="sp-modal-title-input" type="text" placeholder="プロンプトタイトル" />
+          </div>
+          <div class="sp-form-row">
+            <label>プロンプト内容:</label>
+            <textarea id="sp-modal-content-input" placeholder="プロンプトを入力（コピペ可）" rows="10"></textarea>
+          </div>
+          <div class="sp-form-row">
+            <label>タグ（カンマ区切り）:</label>
+            <input id="sp-modal-tags-input" type="text" placeholder="例: 仕事, メール, 英語" />
+          </div>
+          <div class="sp-form-row">
+            <label>テーブル:</label>
+            <select id="sp-modal-table-input">
+              <option value="">テーブル指定なし</option>
+            </select>
+          </div>
+        </div>
+        <div class="sp-modal-footer">
+          <button id="sp-modal-save" class="sp-modal-btn-primary">保存</button>
+          <button id="sp-modal-cancel" class="sp-modal-btn-secondary">キャンセル</button>
+        </div>
+      </div>
+    </div>
     <script type="module" src="sidepanel.js"></script>
   </body>
 </html>

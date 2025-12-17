@@ -44,25 +44,141 @@ api.runtime.onMessage.addListener((request, sender, sendResponse) => {
 });
 
 function pastePromptToPage(promptText) {
-  // ChatGPTのプロンプト入力欄を探して貼り付け
-  const textarea = document.querySelector("textarea[data-id='root']") ||
-                   document.querySelector("textarea[placeholder*='Message']") ||
-                   document.querySelector("textarea") ||
-                   document.querySelector("[contenteditable='true']");
+  console.log("pastePromptToPage called with text length:", promptText.length);
   
-  if (textarea) {
-    if (textarea.tagName === "TEXTAREA") {
-      textarea.value = promptText;
-      textarea.dispatchEvent(new Event("input", { bubbles: true }));
-    } else {
-      textarea.textContent = promptText;
-      textarea.dispatchEvent(new Event("input", { bubbles: true }));
+  // まずクリップボードにコピー
+  navigator.clipboard.writeText(promptText).then(() => {
+    console.log("Text copied to clipboard");
+    
+    // ChatGPTのプロンプト入力欄を探す
+    let textarea = null;
+    
+    const selectors = [
+      "textarea[data-id='root']",
+      "textarea[placeholder*='Message']",
+      "textarea[placeholder*='メッセージ']",
+      "textarea[placeholder*='Send a message']",
+      "textarea[tabindex='0']",
+      "textarea[data-testid='prompt-textarea']",
+      "textarea",
+      "[contenteditable='true'][role='textbox']",
+      "[contenteditable='true']",
+      "#prompt-textarea",
+      ".prompt-textarea",
+      "[role='textbox'][contenteditable='true']"
+    ];
+    
+    for (const selector of selectors) {
+      textarea = document.querySelector(selector);
+      if (textarea) {
+        console.log("Found input element with selector:", selector);
+        break;
+      }
     }
+    
+    if (!textarea) {
+      console.error("Input element not found");
+      alert("プロンプトをクリップボードにコピーしました。入力欄をクリックしてCtrl+V（MacはCmd+V）で貼り付けてください。");
+      return;
+    }
+    
+    // 入力欄にフォーカス
     textarea.focus();
-  } else {
-    // フォールバック: クリップボードにコピー
-    navigator.clipboard.writeText(promptText).then(() => {
-      alert("プロンプトをクリップボードにコピーしました。手動で貼り付けてください。");
-    });
-  }
+    textarea.scrollIntoView({ behavior: "smooth", block: "center" });
+    
+    // 少し待ってから貼り付けを実行
+    setTimeout(() => {
+      try {
+        // 方法1: 直接値を設定してイベントを発火
+        if (textarea.tagName === "TEXTAREA") {
+          // textareaの場合
+          const nativeInputValueSetter = Object.getOwnPropertyDescriptor(window.HTMLTextAreaElement.prototype, "value").set;
+          nativeInputValueSetter.call(textarea, promptText);
+          
+          // 複数のイベントを発火
+          const events = ['input', 'change', 'keydown', 'keyup'];
+          events.forEach(eventType => {
+            const event = new Event(eventType, { bubbles: true, cancelable: true });
+            textarea.dispatchEvent(event);
+          });
+        } else {
+          // contenteditableの場合
+          textarea.textContent = promptText;
+          textarea.innerText = promptText;
+          
+          const inputEvent = new Event("input", { bubbles: true, cancelable: true });
+          textarea.dispatchEvent(inputEvent);
+        }
+        
+        // 方法2: キーボードイベントで貼り付けをシミュレート
+        const isMac = navigator.platform.toUpperCase().indexOf('MAC') >= 0;
+        const pasteKey = isMac ? 'Meta' : 'Control';
+        
+        // Ctrl+V (またはCmd+V) をシミュレート
+        const pasteEvent = new KeyboardEvent('keydown', {
+          key: pasteKey === 'Meta' ? 'Meta' : 'Control',
+          code: pasteKey === 'Meta' ? 'MetaLeft' : 'ControlLeft',
+          keyCode: pasteKey === 'Meta' ? 91 : 17,
+          which: pasteKey === 'Meta' ? 91 : 17,
+          ctrlKey: pasteKey === 'Control',
+          metaKey: pasteKey === 'Meta',
+          bubbles: true,
+          cancelable: true
+        });
+        
+        textarea.dispatchEvent(pasteEvent);
+        
+        // Vキーを押す
+        setTimeout(() => {
+          const vKeyEvent = new KeyboardEvent('keydown', {
+            key: 'v',
+            code: 'KeyV',
+            keyCode: 86,
+            which: 86,
+            ctrlKey: pasteKey === 'Control',
+            metaKey: pasteKey === 'Meta',
+            bubbles: true,
+            cancelable: true
+          });
+          textarea.dispatchEvent(vKeyEvent);
+          
+          // keyupイベント
+          setTimeout(() => {
+            const vKeyUpEvent = new KeyboardEvent('keyup', {
+              key: 'v',
+              code: 'KeyV',
+              keyCode: 86,
+              which: 86,
+              ctrlKey: pasteKey === 'Control',
+              metaKey: pasteKey === 'Meta',
+              bubbles: true,
+              cancelable: true
+            });
+            textarea.dispatchEvent(vKeyUpEvent);
+            
+            const pasteKeyUpEvent = new KeyboardEvent('keyup', {
+              key: pasteKey === 'Meta' ? 'Meta' : 'Control',
+              code: pasteKey === 'Meta' ? 'MetaLeft' : 'ControlLeft',
+              keyCode: pasteKey === 'Meta' ? 91 : 17,
+              which: pasteKey === 'Meta' ? 91 : 17,
+              ctrlKey: pasteKey === 'Control',
+              metaKey: pasteKey === 'Meta',
+              bubbles: true,
+              cancelable: true
+            });
+            textarea.dispatchEvent(pasteKeyUpEvent);
+          }, 50);
+        }, 50);
+        
+        console.log("Paste simulation completed");
+      } catch (err) {
+        console.error("Error in paste simulation:", err);
+        alert("プロンプトをクリップボードにコピーしました。入力欄をクリックしてCtrl+V（MacはCmd+V）で貼り付けてください。");
+      }
+    }, 100);
+    
+  }).catch((err) => {
+    console.error("Clipboard write failed:", err);
+    alert("クリップボードへのコピーに失敗しました。手動でコピーしてください。");
+  });
 }

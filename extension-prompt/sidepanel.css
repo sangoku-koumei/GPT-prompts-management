@@ -180,6 +180,20 @@ button:hover {
   gap: 8px;
 }
 
+.sp-selected .actions-vertical {
+  flex-direction: column;
+  gap: 6px;
+  min-width: 120px;
+}
+
+.sp-selected .actions-vertical button {
+  width: 100%;
+  padding: 8px 12px;
+  font-size: 13px;
+  white-space: nowrap;
+  text-align: center;
+}
+
 .hidden {
   display: none;
 }
@@ -192,5 +206,183 @@ button:hover {
   color: #6b7280;
   font-size: 12px;
   margin: 0;
+}
+
+.sp-tabs {
+  display: flex;
+  gap: 0;
+  background: #ffffff;
+  border-bottom: 1px solid #e0e6ed;
+  padding: 0 12px;
+}
+
+.sp-tab-button {
+  padding: 10px 16px;
+  border: none;
+  background: transparent;
+  color: #6b7280;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: all 0.1s ease;
+  font-size: 13px;
+  font-weight: 500;
+  width: auto;
+}
+
+.sp-tab-button:hover {
+  color: #1f2933;
+  background: #f7f8fa;
+}
+
+.sp-tab-button.active {
+  color: #2563eb;
+  border-bottom-color: #2563eb;
+  background: transparent;
+}
+
+.sp-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+}
+
+.sp-modal.hidden {
+  display: none !important;
+}
+
+.sp-modal-content {
+  background: #ffffff;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 600px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.sp-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e0e6ed;
+}
+
+.sp-modal-header h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.sp-modal-close {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  color: #6b7280;
+  border-radius: 4px;
+}
+
+.sp-modal-close:hover {
+  background: #f7f8fa;
+  color: #1f2933;
+}
+
+.sp-modal-body {
+  padding: 20px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.sp-form-row {
+  margin-bottom: 16px;
+}
+
+.sp-form-row label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1f2933;
+}
+
+.sp-form-row input[type="text"],
+.sp-form-row textarea,
+.sp-form-row select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cfd8e3;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  background: #ffffff;
+}
+
+.sp-form-row textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.sp-modal-footer {
+  display: flex;
+  gap: 8px;
+  padding: 16px 20px;
+  border-top: 1px solid #e0e6ed;
+  justify-content: flex-end;
+}
+
+.sp-modal-btn-primary,
+.sp-modal-btn-secondary {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid #cfd8e3;
+  width: auto;
+}
+
+.sp-modal-btn-primary {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+.sp-modal-btn-primary:hover {
+  background: #1d4ed8;
+}
+
+.sp-modal-btn-secondary {
+  background: #ffffff;
+  color: #1f2933;
+}
+
+.sp-modal-btn-secondary:hover {
+  background: #f7f8fa;
+}
+
+.sp-selected-content {
+  font-size: 13px;
+  color: #4b5563;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  max-height: 200px;
+  overflow-y: auto;
+  margin-top: 8px;
+  padding: 8px;
+  background: #f7f8fa;
+  border-radius: 6px;
 }
 

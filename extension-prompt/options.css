@@ -398,6 +398,10 @@ button:hover {
   display: block;
 }
 
+.tab-content.hidden {
+  display: none !important;
+}
+
 .prompt-controls {
   display: flex;
   gap: 8px;
@@ -480,5 +484,137 @@ button:hover {
 .prompt-item-actions button {
   padding: 6px 8px;
   font-size: 12px;
+}
+
+.prompt-modal {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  background: rgba(0, 0, 0, 0.5) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  z-index: 10000 !important;
+}
+
+.prompt-modal.hidden {
+  display: none !important;
+}
+
+.prompt-modal-content {
+  background: #ffffff;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 700px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.prompt-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e0e6ed;
+}
+
+.prompt-modal-header h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.prompt-modal-close {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  color: #6b7280;
+  border-radius: 4px;
+}
+
+.prompt-modal-close:hover {
+  background: #f7f8fa;
+  color: #1f2933;
+}
+
+.prompt-modal-body {
+  padding: 20px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.prompt-form-row {
+  margin-bottom: 16px;
+}
+
+.prompt-form-row label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1f2933;
+}
+
+.prompt-form-row input[type="text"],
+.prompt-form-row textarea,
+.prompt-form-row select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cfd8e3;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  background: #ffffff;
+}
+
+.prompt-form-row textarea {
+  resize: vertical;
+  min-height: 150px;
+}
+
+.prompt-modal-footer {
+  display: flex;
+  gap: 8px;
+  padding: 16px 20px;
+  border-top: 1px solid #e0e6ed;
+  justify-content: flex-end;
+}
+
+.prompt-modal-btn-primary,
+.prompt-modal-btn-secondary {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid #cfd8e3;
+}
+
+.prompt-modal-btn-primary {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+.prompt-modal-btn-primary:hover {
+  background: #1d4ed8;
+}
+
+.prompt-modal-btn-secondary {
+  background: #ffffff;
+  color: #1f2933;
+}
+
+.prompt-modal-btn-secondary:hover {
+  background: #f7f8fa;
 }
 

@@ -85,7 +85,6 @@ function bindElements() {
   els.tabPrompts = document.getElementById("tab-prompts");
   els.sectionGpts = document.getElementById("section-gpts");
   els.sectionPrompts = document.getElementById("section-prompts");
-  els.promptAddBtn = document.getElementById("promptAddBtn");
   els.promptImportBtn = document.getElementById("promptImportBtn");
   els.promptImportFile = document.getElementById("promptImportFile");
   els.promptExportBtn = document.getElementById("promptExportBtn");
@@ -93,67 +92,156 @@ function bindElements() {
   els.promptTableSelect = document.getElementById("promptTableSelect");
   els.promptTagChips = document.getElementById("promptTagChips");
   els.promptListContainer = document.getElementById("promptListContainer");
+  els.promptModal = document.getElementById("prompt-modal");
+  els.promptModalTitle = document.getElementById("prompt-modal-title");
+  els.promptModalTitleInput = document.getElementById("prompt-modal-title-input");
+  els.promptModalContentInput = document.getElementById("prompt-modal-content-input");
+  els.promptModalTagsInput = document.getElementById("prompt-modal-tags-input");
+  els.promptModalTableInput = document.getElementById("prompt-modal-table-input");
+  els.promptModalClose = document.getElementById("prompt-modal-close");
+  els.promptModalCancel = document.getElementById("prompt-modal-cancel");
+  els.promptModalSave = document.getElementById("prompt-modal-save");
 }
 
 function attachHandlers() {
-  els.searchInput.addEventListener("input", (e) => {
-    uiState.query = e.target.value;
-    renderList();
+  console.log("attachHandlers: 開始");
+  console.log("els.searchInput:", els.searchInput);
+  console.log("els.tabGpts:", els.tabGpts);
+  console.log("els.tabPrompts:", els.tabPrompts);
+  
+  if (els.searchInput) {
+    els.searchInput.addEventListener("input", (e) => {
+      uiState.query = e.target.value;
+      renderList();
+    });
+  }
+  if (els.sortSelect) {
+    els.sortSelect.addEventListener("change", (e) => {
+      uiState.sort = e.target.value;
+      renderList();
+    });
+  }
+  if (els.starOnly) {
+    els.starOnly.addEventListener("change", (e) => {
+      uiState.starOnly = e.target.checked;
+      renderList();
+    });
+  }
+  if (els.pinnedOnly) {
+    els.pinnedOnly.addEventListener("change", (e) => {
+      uiState.pinnedOnly = e.target.checked;
+      renderList();
+    });
+  }
+  if (els.tableSelect) {
+    els.tableSelect.addEventListener("change", (e) => {
+      uiState.table = e.target.value;
+      renderList();
+    });
+  }
+  if (els.tagMode) {
+    els.tagMode.addEventListener("change", (e) => {
+      uiState.tagMode = e.target.value;
+      renderList();
+    });
+  }
+  if (els.categorySelect) {
+    els.categorySelect.addEventListener("change", (e) => {
+      uiState.category = e.target.value;
+      renderList();
+    });
+  }
+  if (els.tableAddBtn) els.tableAddBtn.addEventListener("click", addTable);
+  if (els.tableInput) {
+    els.tableInput.addEventListener("keypress", (e) => {
+      if (e.key === "Enter") addTable();
+    });
+  }
+  if (els.addBtn) els.addBtn.addEventListener("click", onAddEntry);
+  if (els.importBtn) els.importBtn.addEventListener("click", () => els.importFile?.click());
+  if (els.importFile) els.importFile.addEventListener("change", onImportFile);
+  if (els.exportBtn) els.exportBtn.addEventListener("click", exportConfig);
+  if (els.scrapeBtn) els.scrapeBtn.addEventListener("click", scrapeActiveTab);
+  if (els.scrapeSidebarBtn) els.scrapeSidebarBtn.addEventListener("click", bulkImportFromSidebar);
+  if (els.scrapePageBtn) els.scrapePageBtn.addEventListener("click", bulkImportFromPage);
+  if (els.viewToggle) {
+    els.viewToggle.addEventListener("click", () => {
+      uiState.view = uiState.view === "table" ? "card" : "table";
+      els.viewToggle.textContent = uiState.view === "table" ? "カード表示に切替" : "テーブル表示に切替";
+      renderList();
+    });
+  }
+  console.log("tabGpts要素:", els.tabGpts);
+  console.log("tabPrompts要素:", els.tabPrompts);
+  if (els.tabGpts) {
+    els.tabGpts.addEventListener("click", () => {
+      console.log("GPTsタブがクリックされました");
+      switchTab("gpts");
+    });
+  } else {
+    console.error("tab-gpts要素が見つかりません");
+  }
+  if (els.tabPrompts) {
+    els.tabPrompts.addEventListener("click", () => {
+      console.log("プロンプトタブがクリックされました");
+      switchTab("prompts");
+    });
+  } else {
+    console.error("tab-prompts要素が見つかりません");
+  }
+  
+  els.promptModalClose = document.getElementById("prompt-modal-close");
+  els.promptModalCancel = document.getElementById("prompt-modal-cancel");
+  els.promptModalSave = document.getElementById("prompt-modal-save");
+  els.promptModal = document.getElementById("prompt-modal");
+  els.promptModalTitle = document.getElementById("prompt-modal-title");
+  els.promptModalTitleInput = document.getElementById("prompt-modal-title-input");
+  els.promptModalContentInput = document.getElementById("prompt-modal-content-input");
+  els.promptModalTagsInput = document.getElementById("prompt-modal-tags-input");
+  els.promptModalTableInput = document.getElementById("prompt-modal-table-input");
+  
+  console.log("モーダル要素の確認:", {
+    modal: els.promptModal,
+    close: els.promptModalClose,
+    cancel: els.promptModalCancel,
+    save: els.promptModalSave
   });
-  els.sortSelect.addEventListener("change", (e) => {
-    uiState.sort = e.target.value;
-    renderList();
-  });
-  els.starOnly.addEventListener("change", (e) => {
-    uiState.starOnly = e.target.checked;
-    renderList();
-  });
-  els.pinnedOnly.addEventListener("change", (e) => {
-    uiState.pinnedOnly = e.target.checked;
-    renderList();
-  });
-  els.tableSelect.addEventListener("change", (e) => {
-    uiState.table = e.target.value;
-    renderList();
-  });
-  els.tagMode.addEventListener("change", (e) => {
-    uiState.tagMode = e.target.value;
-    renderList();
-  });
-  els.categorySelect.addEventListener("change", (e) => {
-    uiState.category = e.target.value;
-    renderList();
-  });
-  els.tableAddBtn.addEventListener("click", addTable);
-  els.tableInput.addEventListener("keypress", (e) => {
-    if (e.key === "Enter") addTable();
-  });
-  els.addBtn.addEventListener("click", onAddEntry);
-  els.importBtn.addEventListener("click", () => els.importFile.click());
-  els.importFile.addEventListener("change", onImportFile);
-  els.exportBtn.addEventListener("click", exportConfig);
-  els.scrapeBtn.addEventListener("click", scrapeActiveTab);
-  els.scrapeSidebarBtn.addEventListener("click", bulkImportFromSidebar);
-  els.scrapePageBtn.addEventListener("click", bulkImportFromPage);
-  els.viewToggle.addEventListener("click", () => {
-    uiState.view = uiState.view === "table" ? "card" : "table";
-    els.viewToggle.textContent = uiState.view === "table" ? "カード表示に切替" : "テーブル表示に切替";
-    renderList();
-  });
-  els.tabGpts.addEventListener("click", () => switchTab("gpts"));
-  els.tabPrompts.addEventListener("click", () => switchTab("prompts"));
-  els.promptAddBtn.addEventListener("click", onAddPrompt);
-  els.promptImportBtn.addEventListener("click", () => els.promptImportFile.click());
-  els.promptImportFile.addEventListener("change", onImportPrompts);
-  els.promptExportBtn.addEventListener("click", exportPrompts);
-  els.promptSearchInput.addEventListener("input", (e) => {
-    uiState.promptQuery = e.target.value;
-    renderPromptList();
-  });
-  els.promptTableSelect.addEventListener("change", (e) => {
-    uiState.promptTable = e.target.value;
-    renderPromptList();
-  });
+  
+  if (els.promptModalClose) {
+    els.promptModalClose.addEventListener("click", () => {
+      console.log("モーダル閉じるボタンがクリックされました");
+      closePromptModal();
+    });
+  }
+  if (els.promptModalCancel) {
+    els.promptModalCancel.addEventListener("click", () => {
+      console.log("モーダルキャンセルボタンがクリックされました");
+      closePromptModal();
+    });
+  }
+  if (els.promptModalSave) {
+    els.promptModalSave.addEventListener("click", () => {
+      console.log("モーダル保存ボタンがクリックされました");
+      savePromptFromModal();
+    });
+  } else {
+    console.error("prompt-modal-save要素が見つかりません");
+  }
+  if (els.promptImportBtn) els.promptImportBtn.addEventListener("click", () => els.promptImportFile?.click());
+  if (els.promptImportFile) els.promptImportFile.addEventListener("change", onImportPrompts);
+  if (els.promptExportBtn) els.promptExportBtn.addEventListener("click", exportPrompts);
+  if (els.promptSearchInput) {
+    els.promptSearchInput.addEventListener("input", (e) => {
+      uiState.promptQuery = e.target.value;
+      renderPromptList();
+    });
+  }
+  if (els.promptTableSelect) {
+    els.promptTableSelect.addEventListener("change", (e) => {
+      uiState.promptTable = e.target.value;
+      renderPromptList();
+    });
+  }
 }
 
 async function loadConfig() {
@@ -1001,14 +1089,30 @@ function removeTable(name) {
 
 // タブ切り替え
 function switchTab(tab) {
+  console.log("switchTab called with:", tab);
   uiState.currentTab = tab;
-  els.tabGpts.classList.toggle("active", tab === "gpts");
-  els.tabPrompts.classList.toggle("active", tab === "prompts");
-  els.sectionGpts.classList.toggle("active", tab === "gpts");
-  els.sectionPrompts.classList.toggle("active", tab === "prompts");
+  
+  if (els.tabGpts) {
+    els.tabGpts.classList.toggle("active", tab === "gpts");
+  }
+  if (els.tabPrompts) {
+    els.tabPrompts.classList.toggle("active", tab === "prompts");
+  }
+  if (els.sectionGpts) {
+    els.sectionGpts.classList.toggle("active", tab === "gpts");
+    els.sectionGpts.classList.toggle("hidden", tab !== "gpts");
+  }
+  if (els.sectionPrompts) {
+    els.sectionPrompts.classList.toggle("active", tab === "prompts");
+    els.sectionPrompts.classList.toggle("hidden", tab !== "prompts");
+  }
+  
   if (tab === "prompts") {
     renderPromptList();
     renderPromptFilters();
+  } else {
+    renderList();
+    renderFilters();
   }
 }
 
@@ -1061,11 +1165,13 @@ function renderPromptItem(p) {
     ${p.table ? `<div><span class="badge">${escapeHtml(p.table)}</span></div>` : ""}
   `;
   const actions = item.querySelector(".prompt-item-actions");
-  actions.appendChild(makeButton("GPTsに貼り付け", () => pastePromptToGPTs(p.content)));
+  actions.appendChild(makeButton("クリップボードにコピー", () => copyPromptToClipboard(p.content)));
   actions.appendChild(makeButton("編集", () => onEditPrompt(p.id)));
   actions.appendChild(makeButton("タグ", () => chooseTagsForPrompt(p.id)));
   actions.appendChild(makeButton("テーブル", () => chooseTableForPrompt(p.id)));
   actions.appendChild(makeButton("削除", () => onDeletePrompt(p.id)));
+  // ダブルクリックでクリップボードにコピー
+  item.addEventListener("dblclick", () => copyPromptToClipboard(p.content));
   return item;
 }
 
@@ -1111,39 +1217,143 @@ function renderPromptFilters() {
   });
 }
 
-async function onAddPrompt() {
-  const title = prompt("プロンプトタイトル");
-  if (!title) return;
-  const content = prompt("プロンプト内容");
-  if (!content) return;
-  const prompt = ensurePrompt({
-    id: crypto.randomUUID(),
-    title,
-    content,
-    tags: [],
-    table: "",
-    createdAt: new Date().toISOString(),
-    updatedAt: new Date().toISOString(),
-    extra: {},
+function openPromptModal(promptId = null) {
+  console.log("openPromptModal called with promptId:", promptId);
+  
+  // モーダル要素を再取得（念のため）
+  const modal = document.getElementById("prompt-modal");
+  const titleInput = document.getElementById("prompt-modal-title-input");
+  const contentInput = document.getElementById("prompt-modal-content-input");
+  const tagsInput = document.getElementById("prompt-modal-tags-input");
+  const tableInput = document.getElementById("prompt-modal-table-input");
+  const modalTitle = document.getElementById("prompt-modal-title");
+  
+  console.log("モーダル要素:", { modal, titleInput, contentInput, tagsInput, tableInput, modalTitle });
+  
+  if (!modal) {
+    console.error("プロンプトモーダルが見つかりません");
+    alert("モーダル要素が見つかりません。ページを再読み込みしてください。");
+    return;
+  }
+  
+  editingPromptId = promptId;
+  
+  // モーダルを確実に表示
+  modal.classList.remove("hidden");
+  modal.style.display = "flex";
+  modal.style.zIndex = "10000";
+  console.log("モーダルを表示しました", modal.style.display, modal.classList, modal.style.zIndex);
+  
+  const tables = Array.isArray(config.settings?.tables) ? config.settings.tables : [];
+  if (tableInput) {
+    tableInput.innerHTML = '<option value="">テーブル指定なし</option>';
+    tables.forEach((t) => {
+      const opt = document.createElement("option");
+      opt.value = t;
+      opt.textContent = t;
+      tableInput.appendChild(opt);
+    });
+  }
+
+  if (promptId) {
+    const prompt = config.prompts.find((p) => p.id === promptId);
+    if (prompt) {
+      if (modalTitle) modalTitle.textContent = "プロンプト編集";
+      if (titleInput) titleInput.value = prompt.title;
+      if (contentInput) contentInput.value = prompt.content;
+      if (tagsInput) tagsInput.value = (prompt.tags || []).join(", ");
+      if (tableInput) tableInput.value = prompt.table || "";
+    }
+  } else {
+    if (modalTitle) modalTitle.textContent = "プロンプト追加";
+    if (titleInput) titleInput.value = "";
+    if (contentInput) contentInput.value = "";
+    if (tagsInput) tagsInput.value = "";
+    if (tableInput) tableInput.value = "";
+  }
+  
+  // elsオブジェクトも更新
+  els.promptModal = modal;
+  els.promptModalTitle = modalTitle;
+  els.promptModalTitleInput = titleInput;
+  els.promptModalContentInput = contentInput;
+  els.promptModalTagsInput = tagsInput;
+  els.promptModalTableInput = tableInput;
+  
+  setTimeout(() => {
+    if (titleInput) titleInput.focus();
+  }, 100);
+}
+
+function closePromptModal() {
+  if (els.promptModal) {
+    els.promptModal.classList.add("hidden");
+    els.promptModal.style.display = "none";
+  }
+  editingPromptId = null;
+}
+
+async function savePromptFromModal() {
+  console.log("savePromptFromModal called");
+  console.log("入力欄要素:", { 
+    titleInput: els.promptModalTitleInput, 
+    contentInput: els.promptModalContentInput,
+    tagsInput: els.promptModalTagsInput,
+    tableInput: els.promptModalTableInput
   });
-  config.prompts.push(prompt);
+  
+  if (!els.promptModalTitleInput || !els.promptModalContentInput) {
+    console.error("モーダルの入力欄が見つかりません");
+    return;
+  }
+  
+  const title = els.promptModalTitleInput.value.trim();
+  const content = els.promptModalContentInput.value.trim();
+  const tagsStr = els.promptModalTagsInput ? els.promptModalTagsInput.value.trim() : "";
+  const table = els.promptModalTableInput ? els.promptModalTableInput.value.trim() : "";
+
+  console.log("入力値:", { title, content, tagsStr, table });
+
+  if (!title || !content) {
+    alert("タイトルとプロンプト内容は必須です");
+    return;
+  }
+
+  const tags = tagsStr.split(",").map((t) => t.trim()).filter(Boolean);
+  const allTags = tags.sort();
+
+  if (editingPromptId) {
+    const prompt = config.prompts.find((p) => p.id === editingPromptId);
+    if (prompt) {
+      prompt.title = title;
+      prompt.content = content;
+      prompt.tags = allTags;
+      prompt.table = table;
+      prompt.updatedAt = new Date().toISOString();
+    }
+  } else {
+    const prompt = ensurePrompt({
+      id: crypto.randomUUID(),
+      title,
+      content,
+      tags: allTags,
+      table,
+      createdAt: new Date().toISOString(),
+      updatedAt: new Date().toISOString(),
+      extra: {},
+    });
+    config.prompts.push(prompt);
+  }
+
   await saveConfig();
+  closePromptModal();
   renderPromptList();
   renderPromptFilters();
-  showToast("プロンプトを追加しました");
+  showToast(editingPromptId ? "プロンプトを更新しました" : "プロンプトを追加しました");
 }
 
 async function onEditPrompt(id) {
-  const prompt = config.prompts.find((p) => p.id === id);
-  if (!prompt) return;
-  const title = prompt("プロンプトタイトル", prompt.title) ?? prompt.title;
-  const content = prompt("プロンプト内容", prompt.content) ?? prompt.content;
-  prompt.title = title || prompt.title;
-  prompt.content = content;
-  prompt.updatedAt = new Date().toISOString();
-  await saveConfig();
-  renderPromptList();
-  showToast("プロンプトを更新しました");
+  openPromptModal(id);
 }
 
 async function onDeletePrompt(id) {
@@ -1181,22 +1391,13 @@ function chooseTableForPrompt(id) {
   });
 }
 
-async function pastePromptToGPTs(promptText) {
+async function copyPromptToClipboard(promptText) {
   try {
-    const [tab] = await api.tabs.query({ active: true, currentWindow: true });
-    if (!tab?.id) throw new Error("アクティブなタブが見つかりません");
-    if (!tab.url?.includes("chat.openai.com") && !tab.url?.includes("chatgpt.com")) {
-      alert("ChatGPTページを開いてください");
-      return;
-    }
-    await api.runtime.sendMessage({
-      action: "pastePromptToGPTs",
-      promptText,
-    });
-    showToast("プロンプトを貼り付けました");
+    await navigator.clipboard.writeText(promptText);
+    showToast("クリップボードにコピーしました");
   } catch (err) {
-    console.error(err);
-    alert("貼り付けに失敗しました: " + err.message);
+    console.error("Copy error:", err);
+    alert("クリップボードへのコピーに失敗しました: " + err.message);
   }
 }
 
