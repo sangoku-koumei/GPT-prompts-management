@@ -192,4 +192,143 @@ body {
   transform: translateY(0);
 }
 
+.sp-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  visibility: visible;
+  opacity: 1;
+}
+
+.sp-modal.hidden {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+}
+
+.sp-modal:not(.hidden) {
+  display: flex !important;
+}
+
+.sp-modal-content {
+  background: #ffffff;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 600px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.sp-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e0e6ed;
+}
+
+.sp-modal-header h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.sp-modal-close {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  color: #6b7280;
+  border-radius: 4px;
+}
+
+.sp-modal-close:hover {
+  background: #f7f8fa;
+  color: #1f2933;
+}
+
+.sp-modal-body {
+  padding: 20px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.sp-form-row {
+  margin-bottom: 16px;
+}
+
+.sp-form-row label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1f2933;
+}
+
+.sp-form-row input[type="text"],
+.sp-form-row textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cfd8e3;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  background: #ffffff;
+}
+
+.sp-form-row textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.sp-modal-footer {
+  display: flex;
+  gap: 8px;
+  padding: 16px 20px;
+  border-top: 1px solid #e0e6ed;
+  justify-content: flex-end;
+}
+
+.sp-modal-btn-primary,
+.sp-modal-btn-secondary {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid #cfd8e3;
+  width: auto;
+}
+
+.sp-modal-btn-primary {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+.sp-modal-btn-primary:hover {
+  background: #1d4ed8;
+}
+
+.sp-modal-btn-secondary {
+  background: #ffffff;
+  color: #1f2933;
+}
+
+.sp-modal-btn-secondary:hover {
+  background: #f7f8fa;
+}
 

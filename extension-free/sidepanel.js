@@ -11,11 +11,59 @@ const DEFAULT_CONFIG = {
 const state = {
   currentTab: "gpts",
   config: { version: 1, gpts: [], prompts: [] },
+  editingPromptId: null,
 };
 
 let toastTimer = null;
 
 const els = {};
+
+// openPromptModal関数を先に定義（hoisting問題を避けるため）
+function openPromptModal(promptId = null) {
+  const modal = document.getElementById("sp-modal");
+  const titleInput = document.getElementById("sp-modal-title-input");
+  const contentInput = document.getElementById("sp-modal-content-input");
+  const modalTitle = document.getElementById("sp-modal-title");
+  
+  if (!modal) {
+    console.error("プロンプトモーダルが見つかりません");
+    alert("モーダル要素が見つかりません。ページを再読み込みしてください。");
+    return;
+  }
+  
+  state.editingPromptId = promptId;
+  
+  // モーダルを確実に表示
+  modal.classList.remove("hidden");
+  modal.style.display = "flex";
+  modal.style.zIndex = "10000";
+  
+  if (promptId) {
+    const promptItem = (state.config.prompts || []).find((p) => p.id === promptId);
+    if (promptItem) {
+      if (modalTitle) modalTitle.textContent = "プロンプト編集";
+      if (titleInput) titleInput.value = promptItem.title;
+      if (contentInput) contentInput.value = promptItem.content;
+    }
+  } else {
+    if (modalTitle) modalTitle.textContent = "プロンプト追加";
+    if (titleInput) titleInput.value = "";
+    if (contentInput) contentInput.value = "";
+  }
+  
+  setTimeout(() => {
+    if (titleInput) titleInput.focus();
+  }, 100);
+}
+
+function closePromptModal() {
+  const modal = document.getElementById("sp-modal");
+  if (modal) {
+    modal.classList.add("hidden");
+    modal.style.display = "none";
+  }
+  state.editingPromptId = null;
+}
 
 document.addEventListener("DOMContentLoaded", async () => {
   try {
@@ -48,7 +96,17 @@ function attachHandlers() {
   els.tabGpts.addEventListener("click", () => switchTab("gpts"));
   els.tabPrompts.addEventListener("click", () => switchTab("prompts"));
   els.saveTabBtn.addEventListener("click", saveCurrentTab);
-  els.addPromptBtn.addEventListener("click", addPrompt);
+  els.addPromptBtn.addEventListener("click", () => openPromptModal());
+
+  // モーダル
+  const modalClose = document.getElementById("sp-modal-close");
+  if (modalClose) modalClose.addEventListener("click", closePromptModal);
+  
+  const modalCancel = document.getElementById("sp-modal-cancel");
+  if (modalCancel) modalCancel.addEventListener("click", closePromptModal);
+  
+  const modalSave = document.getElementById("sp-modal-save");
+  if (modalSave) modalSave.addEventListener("click", savePrompt);
 }
 
 function switchTab(tab) {
@@ -156,7 +214,8 @@ function renderPromptItem(p) {
     <div class="sp-item-content">${escapeHtml(p.content)}</div>
   `;
   const actions = item.querySelector(".sp-item-actions");
-  actions.appendChild(makeButton("編集", () => editPrompt(p.id)));
+  actions.appendChild(makeButton("編集", () => openPromptModal(p.id)));
+  actions.appendChild(makeButton("クリップボードにコピー", () => copyPromptToClipboard(p.content)));
   actions.appendChild(makeButton("削除", () => deletePrompt(p.id)));
   return item;
 }
@@ -233,28 +292,48 @@ function scrapePage() {
   };
 }
 
-async function addPrompt() {
-  if (state.config.prompts.length >= MAX_ITEMS) {
+async function savePrompt() {
+  const titleInput = document.getElementById("sp-modal-title-input");
+  const contentInput = document.getElementById("sp-modal-content-input");
+
+  if (!titleInput || !contentInput) {
+    console.error("モーダルの入力欄が見つかりません");
+    return;
+  }
+
+  const title = titleInput.value.trim();
+  const content = contentInput.value.trim();
+
+  if (!title || !content) {
+    alert("タイトルとプロンプト内容は必須です");
+    return;
+  }
+
+  if (state.config.prompts.length >= MAX_ITEMS && !state.editingPromptId) {
     alert(`プロンプトは最大${MAX_ITEMS}つまで保存できます。`);
     return;
   }
 
-  const title = prompt("プロンプトタイトル");
-  if (!title) return;
-  const content = prompt("プロンプト内容");
-  if (!content) return;
+  if (state.editingPromptId) {
+    const existingPromptItem = state.config.prompts.find((item) => item.id === state.editingPromptId);
+    if (existingPromptItem) {
+      existingPromptItem.title = title;
+      existingPromptItem.content = content;
+    }
+  } else {
+    const newPrompt = ensurePrompt({
+      id: crypto.randomUUID(),
+      title,
+      content,
+    });
+    state.config.prompts.push(newPrompt);
+  }
 
-  const prompt = ensurePrompt({
-    id: crypto.randomUUID(),
-    title,
-    content,
-  });
-
-  state.config.prompts.push(prompt);
   await saveConfig();
+  closePromptModal();
   renderAll();
   setStatus(`準備完了 (GPTs: ${state.config.gpts.length}/${MAX_ITEMS}, プロンプト: ${state.config.prompts.length}/${MAX_ITEMS})`);
-  showToast("追加しました");
+  showToast(state.editingPromptId ? "プロンプトを更新しました" : "プロンプトを追加しました");
 }
 
 async function editGpts(id) {
@@ -271,16 +350,14 @@ async function editGpts(id) {
   showToast("更新しました");
 }
 
-async function editPrompt(id) {
-  const prompt = state.config.prompts.find((p) => p.id === id);
-  if (!prompt) return;
-  const title = prompt("プロンプトタイトル", prompt.title) ?? prompt.title;
-  const content = prompt("プロンプト内容", prompt.content) ?? prompt.content;
-  prompt.title = title || prompt.title;
-  prompt.content = content;
-  await saveConfig();
-  renderAll();
-  showToast("更新しました");
+async function copyPromptToClipboard(promptText) {
+  try {
+    await navigator.clipboard.writeText(promptText);
+    showToast("クリップボードにコピーしました");
+  } catch (err) {
+    console.error("Copy error:", err);
+    alert("クリップボードへのコピーに失敗しました: " + err.message);
+  }
 }
 
 async function deleteGpts(id) {

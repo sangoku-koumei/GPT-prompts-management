@@ -36,6 +36,28 @@
     </main>
 
     <div id="sp-toast" class="sp-toast"></div>
+    <div id="sp-modal" class="sp-modal hidden">
+      <div class="sp-modal-content">
+        <div class="sp-modal-header">
+          <h3 id="sp-modal-title">プロンプト追加</h3>
+          <button id="sp-modal-close" class="sp-modal-close">×</button>
+        </div>
+        <div class="sp-modal-body">
+          <div class="sp-form-row">
+            <label>タイトル:</label>
+            <input id="sp-modal-title-input" type="text" placeholder="プロンプトタイトル" />
+          </div>
+          <div class="sp-form-row">
+            <label>プロンプト内容:</label>
+            <textarea id="sp-modal-content-input" placeholder="プロンプトを入力（コピペ可）" rows="10"></textarea>
+          </div>
+        </div>
+        <div class="sp-modal-footer">
+          <button id="sp-modal-save" class="sp-modal-btn-primary">保存</button>
+          <button id="sp-modal-cancel" class="sp-modal-btn-secondary">キャンセル</button>
+        </div>
+      </div>
+    </div>
     <script type="module" src="sidepanel.js"></script>
   </body>
 </html>
